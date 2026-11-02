@@ -7,15 +7,6 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
-| Bind an approval retry to its provider and consent | tips/multi-office-approval-ids.md | idempotency, postgres, consent | 2026-11-19 |
-| Resolve JSX imports in virtual browser fixtures | tips/esbuild-browser-fixture-jsx.md | esbuild, jsx, fixtures, playwright | 2026-11-19 |
-| Reconcile browser click and network acknowledgement in either order | tips/playwright-acknowledgement-order.md | playwright, chromium, event-order, acknowledgement | 2026-11-19 |
-| Verify Playwright page functions through the repository test entry point | tips/tsx-playwright-evaluate-helper-names.md | tsx, esbuild, chromium, evaluate | 2026-11-19 |
-| Recognize a booking label beside an inline SVG | tips/calendar-icon-label-whitespace.md | playwright, regression, whitespace, calendar | 2026-11-19 |
-| Verify an embedded public appointment widget | tips/verify-public-appointment-widget.md | harbor, booking, mobile, dates | 2026-11-19 |
-| Match the Next dev server origin in browser checks | tips/next-local-browser-test-origin.md | nextjs, playwright, origin, localhost, hydration | 2026-11-19 |
-| Verify private fact history after an account switch | tips/harbor-private-facts-account-switch.md | harbor, privacy, owner, inquiry, browser | 2026-11-19 |
-| Verify Harbor rehearsal receipts locally | tips/harbor-rehearsal-receipt-verification.md | harbor, pglite, tsx, sandbox, jsonpath | 2026-11-18 |
 | Skills must live in global skill dirs | learnings/gotchas.md | skills, factory, configuration, droids, agents | 2026-02-07 |
 | macOS tempfile paths can flip between /var and /private/var | learnings/gotchas.md | macos, pathlib, tempfile, symlink, tests | 2026-03-15 |
 | Multi-city walk-forward probes can hit Kalshi historical read timeouts | learnings/gotchas.md | kalshi, backtest, walkforward, timeout, diagnostics | 2026-03-15 |
@@ -153,11 +144,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Inspect Xcode-optimized app icon PNGs | learnings/tools.md | ios, pngcrush, app-icon, xcode | 2026-09-21 |
 
 | Plain SwiftUI list buttons need an explicit hit region | learnings/gotchas.md | swiftui, button, contentShape, accessibility, ui-tests | 2026-09-21 |
-
-| Verify an embedded consultation calendar | tips/verify-consultation-availability.md | booking, timezone, highlevel, calendar | 2026-11-16 |
-
-| Verify browser checkpoint durability under process termination | tips/browser-checkpoint-durability.md | chromium, storage, crash-recovery, playwright | 2026-11-18 |
-| Verify a live booking click offline | tips/verify-public-form-click-offline.md | booking, playwright, duplicate-prevention | 2026-11-19 |
-| Select a Wix Bookings time slot on mobile | tips/select-wix-bookings-mobile-slot.md | wix, playwright, radio, mobile | 2026-11-19 |
-| Keep browser callbacks portable across Node and tsx | tips/browser-evaluate-tsx-keep-names.md | playwright, tsx, browser | 2026-11-19 |
-| Observe provisional Wix Bookings through receipt hydration | tips/wix-created-confirmation.md | wix, booking, playwright, hydration | 2026-11-19 |
+| Verify insurance AI source vintages and denominators | tips/insurance-ai-source-vintages.md | insurance, research, naic, bls, source-provenance | 2026-11-02 |
