@@ -23,3 +23,13 @@ Primary starting points:
 - https://insurancecode.org.au/resources/oversight-of-external-experts-follow-up/
 
 Full synthesis: /Users/dansullivan/Documents/ChatGPT/Freedom/claims-expertise-gap-evidence.md
+
+### U.S. specialist-report follow-up (2026-11-06)
+
+Distinguish report authorship, internal peer review, independent review of another firm, and coverage decisions. AREHNA explicitly offers other-firm engineering report validation; Trident describes its own two-expert QA; WPIRS advertises impairment review at $995/case (separate software is $995/year). Do not label the category unserved. NY AG Murky Waters pp23–24 documents historical specialty mismatch; Sandy court sanctions cover misconduct, not a clean technical-error loss. ECAB14-0252 establishes $6,616.87 overpayment from a medical-adviser rating error despite specialist access. Later differing opinions do not automatically prove error: ECAB21-0836 reverses debt for unresolved medical conflict.
+
+```sh
+rg -n 'actual|sanction|independent|denominator|Limits' /Users/dansullivan/Documents/ChatGPT/Freedom/us-specialist-*.md
+```
+
+Full synthesis: /Users/dansullivan/Documents/ChatGPT/Freedom/us-specialist-report-review.md
