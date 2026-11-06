@@ -145,3 +145,5 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Plain SwiftUI list buttons need an explicit hit region | learnings/gotchas.md | swiftui, button, contentShape, accessibility, ui-tests | 2026-09-21 |
 | Verify insurance AI source vintages and denominators | tips/insurance-ai-source-vintages.md | insurance, research, naic, bls, source-provenance | 2026-11-02 |
+
+| [Claims gap evidence](tips/claims-gap-evidence.md) | Separate payment errors, expertise attribution, controls and residual commercial gap | insurance, research, audits |
