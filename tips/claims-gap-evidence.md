@@ -33,3 +33,7 @@ rg -n 'actual|sanction|independent|denominator|Limits' /Users/dansullivan/Docume
 ```
 
 Full synthesis: /Users/dansullivan/Documents/ChatGPT/Freedom/us-specialist-report-review.md
+
+### Review-access evidence boundary
+
+CA State Auditor2019-106 observed 4/32 selected StateFund claims denied pending unavailable medical examinations, accepted average4months later. This is examination access, not records-only report-review scarcity. 2019-102 fee/supply findings predate2021 fee reform. Texas2026 designated-doctor report measures appointment-to-narrative receipt, not appointment queue or independent-review availability. Do not infer carrier unwillingness to buy review from public price or contracted deadline alone. Details: Freedom/specialist-review-cost-time.md.

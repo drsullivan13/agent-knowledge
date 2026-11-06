@@ -148,3 +148,5 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | [Claims gap evidence](tips/claims-gap-evidence.md) | Separate payment errors, expertise attribution, controls and residual commercial gap | insurance, research, audits |
 | Separate book-roll data exchange from policy conversion | tips/insurance-book-roll-research.md | insurance, book-roll, book-transfer, research | 2026-11-06 |
+
+| [Local PDF runtime](tips/local-pdf-runtime.md) | Bundled Python and visual PDF verification on macOS | pdf, reportlab, runtime |
