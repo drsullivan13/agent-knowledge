@@ -37,3 +37,7 @@ Full synthesis: /Users/dansullivan/Documents/ChatGPT/Freedom/us-specialist-repor
 ### Review-access evidence boundary
 
 CA State Auditor2019-106 observed 4/32 selected StateFund claims denied pending unavailable medical examinations, accepted average4months later. This is examination access, not records-only report-review scarcity. 2019-102 fee/supply findings predate2021 fee reform. Texas2026 designated-doctor report measures appointment-to-narrative receipt, not appointment queue or independent-review availability. Do not infer carrier unwillingness to buy review from public price or contracted deadline alone. Details: Freedom/specialist-review-cost-time.md.
+
+### Engineering-auditor data and label constraints (2026-11-06)
+
+FEMA public appeal summaries are selected dispositions, not full report/photo packets or engineering truth labels. ASCE https://www.asce.org/about-asce/terms-conditions/ expressly restricts licensed content/derived material in AI inputs, training and datasets; retrieval is not an automatic workaround. Need permissioned reference sources plus distinct rights for file review, evaluation, training and cross-client reuse. Label findings against source evidence with independent qualified reviewers; retain reasonable disagreement and insufficient evidence. Missing upload attachment does not establish a deficient inspection. Rule metadata must distinguish mandates, recommendations, assignment requirements and heuristics. Detailed design: /Users/dansullivan/Documents/ChatGPT/Freedom/auditor-first-version-design.md.
