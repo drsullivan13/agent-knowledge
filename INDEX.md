@@ -147,3 +147,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify insurance AI source vintages and denominators | tips/insurance-ai-source-vintages.md | insurance, research, naic, bls, source-provenance | 2026-11-02 |
 
 | [Claims gap evidence](tips/claims-gap-evidence.md) | Separate payment errors, expertise attribution, controls and residual commercial gap | insurance, research, audits |
+| Separate book-roll data exchange from policy conversion | tips/insurance-book-roll-research.md | insurance, book-roll, book-transfer, research | 2026-11-06 |
