@@ -150,3 +150,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Separate book-roll data exchange from policy conversion | tips/insurance-book-roll-research.md | insurance, book-roll, book-transfer, research | 2026-11-06 |
 
 | [Local PDF runtime](tips/local-pdf-runtime.md) | Bundled Python and visual PDF verification on macOS | pdf, reportlab, runtime |
+| Artifact Tool finalization and PDF export fallback | tips/presentation-export-fallback.md | presentations, artifact-tool, pdf, runtime, soffice | 2026-11-06 |
