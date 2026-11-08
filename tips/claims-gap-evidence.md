@@ -58,3 +58,24 @@ Read pp. 11–12 for the deleted sand/access limitation and p. 14 for reinspecti
 ### Commands / Code
 
 Use web.find on the government-hosted November 7, 2014 order for `sand` and `approximately $11,000`. Verify the physical pagination in the returned lines. Original: https://www.govinfo.gov/content/pkg/USCOURTS-nyed-2_14-cv-00469/pdf/USCOURTS-nyed-2_14-cv-00469-0.pdf .
+
+## Use executed unit prices and separate claim-frequency denominators
+**Date:** 2026-11-08
+**Context:** US claims-engineering buyer validation
+**Tags:** insurance, procurement, peer-review, pricing, denominators
+
+### Problem / Observation
+
+A vendor’s offering, an approved spending ceiling, an executed per-review fee and actual purchased review counts answer different questions. Engineering expenses on a claim can include the initial investigation.
+
+### Resolution / Insight
+
+Citizens’ executed Florida sinkhole agreements effective February 12, 2026 define disputed-report peer review in section 1.17 and give base fees of $888 or $935 in Exhibit A. The service may include fieldwork. Its public assignment totals do not isolate actual peer reviews. FEMA’s April 2, 2015 bulletin records 15,841 of 144,473 Hurricane Sandy claims with engineering expense, or 10.96%. Use that as an event-specific engineering-expense rate. Do not transfer the rate to paid independent audits or the sinkhole fee to residential flood pricing.
+
+### Commands / Code
+
+```sh
+pdftotext -layout /private/tmp/citizens-sinkhole-executed-sdii.pdf - | rg -ni -C 4 'Peer Review|Per Review|Effective Date'
+```
+
+Source: https://www.citizensfla.com/documents/20702/40110606/Contract%20Sdii-Holdco%20LLC%20dba%20Sdii%20Global%20LLC.pdf and https://www.co.monmouth.nj.us/documents/24/Sandy_NFIP_Reform_04022015.pdf . Page 2 of the bulletin contains the original denominator. FEMA A1, A6 and C13 illustrate how to check whether crucial evidence was available prior to a denial or arrived during appeal. See research-engineering-assignment-volume.md and research-engineering-appeals.md in the Freedom workspace.
