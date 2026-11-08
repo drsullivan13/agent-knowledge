@@ -98,3 +98,24 @@ Use output/pitch/claims-report-review-software.pdf and its PPTX as the current m
 ```sh
 rg -n 'What the computer|homeowners contact|national business|make money' /Users/dansullivan/Documents/ChatGPT/Freedom/tmp/pitch/software/slides.json
 ```
+
+## Qualify WYO data uses and claims QA software pilot denominators
+**Date:** 2026-11-08
+**Context:** Freedom software build plan and claims-file pilot acquisition
+**Tags:** insurance, WYO, data-rights, evaluation, pricing, claims-quality
+
+### Problem / Observation
+
+Possession of NFIP engineering records and a willing claims sponsor do not establish broad evaluation or model-training rights. Existing carrier audit infrastructure also changes the actual comparator and potential budget owner.
+
+### Resolution / Insight
+
+Review the participating insurer’s executed arrangement for the actual dates. The published FY2026 and FY2027 WYO arrangements restrict use of nonpublic arrangement data outside its scope (Art III.F.2.b); Art XII.C.1 restricts disclosure of qualifying FEMA confidential material. The FY2027 start was corrected to December 1, 2026. Separate service processing, internal evaluation, reusable benchmarks, commercial training and cross-client use. Citizens' March/April 2024 procurement record reports Inpoint SaaS assisted 54,188 end-to-end claim audits since 2021 across claim categories. Do not count these as engineering reports. Keep attempted cases, billable files, blinded reference reads and operational comparator reviews separate. Reserve held-out files before calibration. A sponsor or adviser owns its review note; the insurer owns the claim decision.
+
+### Commands / Code
+
+```sh
+rg -n 'first data request|Where to get|Who to speak|What one paid file' /Users/dansullivan/Documents/ChatGPT/Freedom/output/claims-review-software-build-plan.md
+```
+
+Primary sources: https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/FY-2026-financial-assistance-subsidy-arrangement.pdf ; https://public-inspection.federalregister.gov/2026-08728.pdf ; https://public-inspection.federalregister.gov/2026-09957.pdf . Citizens board procurement https://www.citizensfla.com/documents/20702/30488971/20240410%2B04Ba%2BClaims%2BQuality%2BAssurance%2BSoftware%2BAI.pdf/3704a9a5-499c-d61c-0972-e3312ef2bfb4?t=1711469965651 .
