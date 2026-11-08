@@ -79,3 +79,22 @@ pdftotext -layout /private/tmp/citizens-sinkhole-executed-sdii.pdf - | rg -ni -C
 ```
 
 Source: https://www.citizensfla.com/documents/20702/40110606/Contract%20Sdii-Holdco%20LLC%20dba%20Sdii%20Global%20LLC.pdf and https://www.co.monmouth.nj.us/documents/24/Sandy_NFIP_Reform_04022015.pdf . Page 2 of the bulletin contains the original denominator. FEMA A1, A6 and C13 illustrate how to check whether crucial evidence was available prior to a denial or arrived during appeal. See research-engineering-assignment-volume.md and research-engineering-appeals.md in the Freedom workspace.
+
+## Freedom claims business is review software with customer-owned human review
+**Date:** 2026-11-08
+**Context:** Freedom insurance startup product definition, corrected by user
+**Tags:** insurance, software, consumer-channel, technical-reports, business-model
+
+### Problem / Observation
+
+An earlier presentation treated the company as a provider of a signed engineer opinion. The founder specifically clarified that the company supplies technology that automates review work. Human users make the final review. Residential floods are the initial domain; nationwide expansion across narrow technical report categories is the longer-term ambition.
+
+### Resolution / Insight
+
+Use output/pitch/claims-report-review-software.pdf and its PPTX as the current model. Design around cross-document evidence links, version comparisons, reasoning questions and review prioritization. Customer staff or their specialists own file-specific judgments. Domain experts may design rubrics and evaluate the system without becoming a deliverable on each claim. Distinguish a homeowner identifying a discrepancy, an adviser using software on the homeowner's behalf, a carrier sponsoring a portal, and a homeowner paying for a one-time product. Price software on value actually captured. Do not use the Citizens human-review fee as software willingness to pay. Keep carrier and policyholder data isolated and qualify each report category and jurisdiction separately.
+
+### Commands / Code
+
+```sh
+rg -n 'What the computer|homeowners contact|national business|make money' /Users/dansullivan/Documents/ChatGPT/Freedom/tmp/pitch/software/slides.json
+```

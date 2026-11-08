@@ -153,3 +153,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Artifact Tool finalization and PDF export fallback | tips/presentation-export-fallback.md | presentations, artifact-tool, pdf, runtime, soffice | 2026-11-06 |
 | Trace a claims mistake to the actual payment in the court record | tips/claims-gap-evidence.md | insurance, flood, evidence, pitch | 2026-11-08 |
 | Use executed unit prices and separate claim-frequency denominators | tips/claims-gap-evidence.md | insurance, procurement, peer-review, pricing, denominators | 2026-11-08 |
+| Freedom claims business is review software with customer-owned human review | tips/claims-gap-evidence.md | insurance, product-scope, software, homeowners | 2026-11-08 |
