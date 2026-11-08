@@ -41,3 +41,20 @@ CA State Auditor2019-106 observed 4/32 selected StateFund claims denied pending 
 ### Engineering-auditor data and label constraints (2026-11-06)
 
 FEMA public appeal summaries are selected dispositions, not full report/photo packets or engineering truth labels. ASCE https://www.asce.org/about-asce/terms-conditions/ expressly restricts licensed content/derived material in AI inputs, training and datasets; retrieval is not an automatic workaround. Need permissioned reference sources plus distinct rights for file review, evaluation, training and cross-client reuse. Label findings against source evidence with independent qualified reviewers; retain reasonable disagreement and insufficient evidence. Missing upload attachment does not establish a deficient inspection. Rule metadata must distinguish mandates, recommendations, assignment requirements and heuristics. Detailed design: /Users/dansullivan/Documents/ChatGPT/Freedom/auditor-first-version-design.md.
+
+## Trace a claims mistake to the actual payment in the court record
+**Date:** 2026-11-08
+**Context:** U.S. structural flood claims and engineering-review pitch research
+**Tags:** insurance, flood, evidence, primary-sources, pitch
+
+### Problem / Observation
+
+Sanctions and policy limits can obscure the actual claim-handling consequence. The November 7, 2014 Sandy court order describes both the unsupported report revision and a subsequent reinspection payment in the same primary record.
+
+### Resolution / Insight
+
+Read pp. 11–12 for the deleted sand/access limitation and p. 14 for reinspection after sand removal. The insurer paid approximately $11,000 for foundation damage found upon reinspection. Keep this distinct from the later $1.1m litigation-cost sanctions and the gross policy-limit settlement. This payment is one observed claim consequence, not prospective audit savings or a prevalence estimate.
+
+### Commands / Code
+
+Use web.find on the government-hosted November 7, 2014 order for `sand` and `approximately $11,000`. Verify the physical pagination in the returned lines. Original: https://www.govinfo.gov/content/pkg/USCOURTS-nyed-2_14-cv-00469/pdf/USCOURTS-nyed-2_14-cv-00469-0.pdf .
