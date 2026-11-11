@@ -157,3 +157,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Qualify WYO data uses and claims QA software pilot denominators | tips/claims-gap-evidence.md | insurance, WYO, software, pilot, evaluation | 2026-11-08 |
 | Verify the unit and access path in public flood-data research | tips/public-data-and-local-skills.md | openfema, flood, archives | 2026-11-11 |
 | Install a Markdown-only skill locally after a GitHub archive 404 | tips/public-data-and-local-skills.md | codex, skills, humanizer | 2026-11-11 |
+| [Restore a missing PDF photo-credit link](tips/pdf-photo-credit-links.md) | Verify and repair image source links in exported slide PDFs | pdf, pypdf, links |
