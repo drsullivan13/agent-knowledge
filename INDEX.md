@@ -155,3 +155,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | Use executed unit prices and separate claim-frequency denominators | tips/claims-gap-evidence.md | insurance, procurement, peer-review, pricing, denominators | 2026-11-08 |
 | Freedom claims business is review software with customer-owned human review | tips/claims-gap-evidence.md | insurance, product-scope, software, homeowners | 2026-11-08 |
 | Qualify WYO data uses and claims QA software pilot denominators | tips/claims-gap-evidence.md | insurance, WYO, software, pilot, evaluation | 2026-11-08 |
+| Verify the unit and access path in public flood-data research | tips/public-data-and-local-skills.md | openfema, flood, archives | 2026-11-11 |
+| Install a Markdown-only skill locally after a GitHub archive 404 | tips/public-data-and-local-skills.md | codex, skills, humanizer | 2026-11-11 |
