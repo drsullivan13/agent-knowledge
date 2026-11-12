@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Avoid persistent lexical bindings in agent-browser eval | tips/agent-browser-eval-scope.md | agent-browser, javascript, eval, browser, screenshots | 2026-11-12 |
 | Skills must live in global skill dirs | learnings/gotchas.md | skills, factory, configuration, droids, agents | 2026-02-07 |
 | macOS tempfile paths can flip between /var and /private/var | learnings/gotchas.md | macos, pathlib, tempfile, symlink, tests | 2026-03-15 |
 | Multi-city walk-forward probes can hit Kalshi historical read timeouts | learnings/gotchas.md | kalshi, backtest, walkforward, timeout, diagnostics | 2026-03-15 |
@@ -174,4 +175,6 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify HTTPS in framework Python on the Harbor Mac | tips/macos-python-collector-tls.md | macos, python, urllib, ssl | 2026-11-12 |
 | Measure dashboard JavaScript in a fresh browser | tips/measure-dashboard-javascript.md | nextjs, performance, playwright | 2026-11-12 |
 | Run Harbor browser checks with installed Chrome | tips/harbor-playwright-system-chrome.md | harbor, playwright, chromium, chrome, macos, testing | 2026-11-12 |
+| Reuse Next.js 16.4's existing development server | tips/next-dev-singleton-preview.md | harbor, nextjs, dev-server, browser, concurrency | 2026-11-12 |
 | Preserve the visible population when publishing review highlights | tips/review-sample-release.md | scoring, provenance, dates, reproducibility | 2026-11-12 |
+| [Share a global design skill](tips/shared-global-design-skill.md) | Install once for Codex and Droid | skills, taste, frontend | 2026-11-12 |
