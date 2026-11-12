@@ -1376,3 +1376,14 @@ When a delegated agent builds a reconciliation or mapping tool, the coordinator'
 2. Reproduce each fail-closed gap directly. Mutate the input in memory (wrong match basis, excluded status, wrong provider ID, altered address) and confirm the tool refuses. A green suite can still miss a missing guard.
 3. With concurrent workers editing the same snapshot, re-derive expectations at verification time. Counts and even record shapes can change mid-task (a `cms.ccn` detail block disappeared while `cms-<CCN>` IDs were published). Anchor identity checks to stable keys (IDs, crosswalk rows, retained source bytes) instead of fields another worker may restructure.
 4. Keep generated templates byte-identical on rerun (`--check` plus a second run reporting no changes) and assert hand-edited originals are unchanged by hash.
+
+## Validate consumed artifacts by internal consistency, not rebuild equality, when inputs churn concurrently
+
+Context: Harbor `scripts/regions/facebook-batch.py` validates the trusted `research/north-jersey/facebook/kit` before auditing a private batch.
+
+- Re-running the kit generator (`module.build()`) inside a consumer and demanding byte-equality with the on-disk artifacts fails spuriously when another session is regenerating runtime inputs at the same time. Observed: `appCatalogSha256` drifted, then the whole kit flipped from 18 to 20 exact IDs mid-run.
+- The stable contract is internal consistency of what you consume: manifest counts match assignments, result enums are well-formed, exact provider IDs are unique, `assigned.json` equals the sorted exact set, `kit.csv` agrees with the manifest per assignment, templates are header-only with columns read from the authoritative importer source (`import.ts`).
+- Accept the small set of legitimate states (here 18 or 20 exact IDs) and fail closed on anything else. Derive downstream behavior (actionable vs blocked) from the artifact's own status fields, never from a frozen baseline the artifact no longer states.
+- Rebuild correctness belongs to the generator's own test suite (`facebook-kit-test.py`); consumers should not duplicate it.
+
+Tags: harbor, reconciliation, validation, concurrent-regeneration, trust-boundary, fail-closed
