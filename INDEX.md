@@ -163,3 +163,4 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Run Harbor locally on this Mac | tips/harbor-local-development.md | harbor, node, npm, local-development | 2026-11-12 |
 | Coordinate Harbor coding work with Droid | tips/harbor-local-development.md | harbor, droid, orchestration | 2026-11-12 |
+| Verify North Jersey source layers and registry scope | tips/harbor-local-development.md | cms, new-jersey, geography, verification | 2026-11-12 |

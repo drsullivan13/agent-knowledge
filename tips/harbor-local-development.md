@@ -34,3 +34,27 @@ Use available local Droids for coding tasks of any size. Start each task with `/
 cd ~/Workspace/eldercare-concierge-poc
 droid exec --auto medium --cwd "$PWD" "/poteto-mode <bounded task and verification>"
 ```
+
+## Verify a North Jersey collection before publishing a market
+
+**Date:** 2026-11-12
+**Context:** Harbor regional data collection on macOS
+**Tags:** cms, new-jersey, geography, verification
+
+### Problem / Observation
+State licensed-unit IDs, campus identities and CMS certification numbers refer to different entities. The state's health-care service firm register can report Active together with a past expiration date. In the 2026-11-12 snapshot, 148 six-county records had that combination. Retain both fields. A registered address or a service ZIP is insufficient to infer admission availability or county-wide home care.
+
+### Resolution / Insight
+Verify geography, the state registry and the two CMS sources independently before consuming generated artifacts. County overlap counts for ZIPs cannot be summed as unique postal locations. For the NJ source snapshot, 270 unique origins included 224 Census points and 46 GeoNames fallbacks. The CMS certification supplement resolves office geography separately from the list of service ZIPs.
+
+### Commands / Code
+
+```sh
+cd ~/Workspace/eldercare-concierge-poc
+python3 scripts/regions/zip-build.py --check
+python3 scripts/regions/nj_test.py
+python3 scripts/regions/cms_collect.py verify
+python3 scripts/regions/cms_pos.py verify
+```
+
+The state tests rebuild retained products and require write access to the checkout. The manifest-based runtime builder checks content hashes. If a concurrent collector expands a snapshot during verification, wait for its artifacts to settle and repeat the build and check together.
