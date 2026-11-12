@@ -1832,3 +1832,21 @@ Button { chooseVersion() } label: {
 ```
 
 The preceding shared-alert diagnosis was also verified: replacing the root alert presenter with a dismissible inline banner, while retaining modal alert presentation, made the invalid-input UI regression pass. The root and modal must not compete to present an alert from the same message transition.
+
+## macOS python.org urlopen fails CERTIFICATE_VERIFY_FAILED; use /etc/ssl/cert.pem
+
+**Context:** Harbor scripts fetching official APIs (geo.nj.gov, Census geocoder) on this Mac.
+
+**Problem:** The stock python.org Python 3 on macOS ships no root certificates, so every `urlopen` to an HTTPS host fails with `[SSL: CERTIFICATE_VERIFY_FAILED] unable to get local issuer certificate` and `certifi` is not installed.
+
+**Fix:** Build the context with the macOS system trust store, matching `scripts/regions/cms_collect.py`:
+
+```python
+cafile = os.environ.get("SSL_CERT_FILE")
+if cafile is None and Path("/etc/ssl/cert.pem").is_file():
+    cafile = "/etc/ssl/cert.pem"
+context = ssl.create_default_context(cafile=cafile)
+urlopen(request, timeout=40, context=context)
+```
+
+**Verification:** `scripts/regions/address-points.py collect` fetched 881 NJ geocoder responses after the fix; before it, all 881 retained bodies were `captureError` stubs.
