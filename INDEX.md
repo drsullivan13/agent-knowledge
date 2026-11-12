@@ -160,3 +160,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | [Restore a missing PDF photo-credit link](tips/pdf-photo-credit-links.md) | Verify and repair image source links in exported slide PDFs | pdf, pypdf, links |
 | [Verify Citizens Florida signed agreements](tips/citizens-procurement-signed-agreements.md) | Resolve public contract JSON to signed scope, prices and permissions | procurement, insurance, json |
 | Install Claude Code/Cursor plugins (pstack) into Droid | learnings/tools.md | factory, droid, plugins, skills, pstack, cursor, marketplace | 2026-11-12 |
+
+| Run Harbor locally on this Mac | tips/harbor-local-development.md | harbor, node, npm, local-development | 2026-11-12 |
