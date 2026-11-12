@@ -48,6 +48,8 @@ Scan this file first to avoid duplicating existing knowledge.
 | Terraform apply can fail after restoring a Secrets Manager secret unless it is imported | learnings/gotchas.md | terraform, aws, secretsmanager, import, state, ec2, deployment | 2026-03-22 |
 | `docker exec` needs `-i` when piping heredoc scripts into container Python | learnings/tools.md | docker, exec, stdin, heredoc, ssh, ec2 | 2026-03-22 |
 | Flow-validator subagents can permission-abort unless prompts are narrowed to explicit read-only commands | learnings/tools.md | factory, subagent, task, permissions, validation, prompts | 2026-03-22 |
+| Derived counts beat hard-coded expected counts in data pipelines | learnings/patterns.md | python, data-pipeline, expected-count, manifest, drift, audit | 2026-11-12 |
+| Stdlib HTMLParser visible-text extraction pattern | learnings/patterns.md | python, htmlparser, html, markdown, stdlib, hidden-elements | 2026-11-12 |
 | TradingLoopRunner mock mode logs `TRADE` unless `paper_trader` is attached | learnings/gotchas.md | kalshi, trading-loop, mock-mode, paper-trading, tests, observability | 2026-03-22 |
 | AlertDispatcher custom transports must implement `post`, not `post_json` | learnings/gotchas.md | slack, alerts, transport, testing, probes, kalshi | 2026-03-22 |
 | Fixed idle poll sleeps can overshoot short release activation windows | learnings/gotchas.md | scheduler, polling, gas, ec2, release-window, observability | 2026-03-29 |
@@ -164,3 +166,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Run Harbor locally on this Mac | tips/harbor-local-development.md | harbor, node, npm, local-development | 2026-11-12 |
 | Coordinate Harbor coding work with Droid | tips/harbor-local-development.md | harbor, droid, orchestration | 2026-11-12 |
 | Verify North Jersey source layers and registry scope | tips/harbor-local-development.md | cms, new-jersey, geography, verification | 2026-11-12 |
+| Verify Harbor market contracts end to end | tips/harbor-market-runtime-contracts.md | harbor, new-jersey, massachusetts, evidence, schemas, testing | 2026-11-12 |
