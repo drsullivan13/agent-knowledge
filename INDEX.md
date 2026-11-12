@@ -174,3 +174,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify HTTPS in framework Python on the Harbor Mac | tips/macos-python-collector-tls.md | macos, python, urllib, ssl | 2026-11-12 |
 | Measure dashboard JavaScript in a fresh browser | tips/measure-dashboard-javascript.md | nextjs, performance, playwright | 2026-11-12 |
 | Run Harbor browser checks with installed Chrome | tips/harbor-playwright-system-chrome.md | harbor, playwright, chromium, chrome, macos, testing | 2026-11-12 |
+| Preserve the visible population when publishing review highlights | tips/review-sample-release.md | scoring, provenance, dates, reproducibility | 2026-11-12 |
