@@ -1081,3 +1081,24 @@ Decode a copy with Xcode pngcrush before visual inspection; keep the optimized b
 ```sh
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun pngcrush -revert-iphone-optimizations -q '/tmp/build/Example.app/AppIcon60x60@2x.png' /tmp/icon-preview.png
 ```
+
+## Install Claude Code / Cursor plugins (e.g. pstack) into Droid
+**Date:** 2026-11-12
+**Context:** Factory Droid 1.9.0 plugins, cursor/plugins marketplace
+**Tags:** factory, droid, plugins, skills, pstack, cursor, claude-code, marketplace
+
+### Problem / Observation
+Wanted Cursor's pstack (cursor/plugins/pstack) in Droid. The repo ships `.claude-plugin/marketplace.json`, and its `pstack` entry points at a generated Claude Code tree (`harness/pstack/claude-code`).
+
+### Resolution / Insight
+Droid reads `.claude-plugin/marketplace.json` as a fallback and translates Claude Code layouts (`agents/` -> `droids/`), so a direct marketplace install works. Marketplace registers as `plugins` (derived from repo name). Skill precedence: project > project plugin > personal (`~/.factory/skills`, `~/.agents/skills`) > user plugin > built-in, so same-named personal skills (tdd, teach) silently win over user-scope plugin skills; `droid doctor --config` reports no collision. Most pstack skills have `disable-model-invocation: true`: they do not appear in the model's skill list and must be invoked as `/poteto-mode`, `/unslop`, etc. Skills still reference Cursor model slugs (grok/opus) and Cursor-only features.
+
+### Commands / Code
+```sh
+droid plugin marketplace add cursor/plugins
+droid plugin install pstack@plugins --scope user
+droid plugin update pstack@plugins --scope user   # later updates
+droid plugin uninstall pstack@plugins --scope user # removal
+# verify: slash invocation from headless
+droid exec "/poteto-help which skill restates a message plainly?"
+```

@@ -159,3 +159,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Install a Markdown-only skill locally after a GitHub archive 404 | tips/public-data-and-local-skills.md | codex, skills, humanizer | 2026-11-11 |
 | [Restore a missing PDF photo-credit link](tips/pdf-photo-credit-links.md) | Verify and repair image source links in exported slide PDFs | pdf, pypdf, links |
 | [Verify Citizens Florida signed agreements](tips/citizens-procurement-signed-agreements.md) | Resolve public contract JSON to signed scope, prices and permissions | procurement, insurance, json |
+| Install Claude Code/Cursor plugins (pstack) into Droid | learnings/tools.md | factory, droid, plugins, skills, pstack, cursor, marketplace | 2026-11-12 |
