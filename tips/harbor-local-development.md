@@ -22,3 +22,15 @@ curl -s -o /dev/null -w '%{http_code}' 'http://127.0.0.1:3000/api/search?zip=021
 ```
 
 Both checks returned 200. The dashboard redirects to /dashboard?demo=1.
+
+## Coordinate Harbor coding work with Droid
+**Date:** 2026-11-12
+**Context:** Harbor project instructions
+**Tags:** harbor, factory, droid, orchestration
+
+Use available local Droids for coding tasks of any size. Start each task with `/poteto-mode`, partition independent edits, inspect the combined diff, and verify behavior in the coordinator. See the Harbor checkout's AGENTS.md.
+
+```sh
+cd ~/Workspace/eldercare-concierge-poc
+droid exec --auto medium --cwd "$PWD" "/poteto-mode <bounded task and verification>"
+```

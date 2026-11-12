@@ -162,3 +162,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Install Claude Code/Cursor plugins (pstack) into Droid | learnings/tools.md | factory, droid, plugins, skills, pstack, cursor, marketplace | 2026-11-12 |
 
 | Run Harbor locally on this Mac | tips/harbor-local-development.md | harbor, node, npm, local-development | 2026-11-12 |
+| Coordinate Harbor coding work with Droid | tips/harbor-local-development.md | harbor, droid, orchestration | 2026-11-12 |
