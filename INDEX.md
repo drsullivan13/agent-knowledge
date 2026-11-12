@@ -172,3 +172,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify delegated reconciliation with independent mappings and gap reproduction | learnings/patterns.md | factory, droid, delegation, reconciliation, verification, harbor | 2026-11-12 |
 | Validate consumed artifacts by internal consistency under concurrent regeneration | learnings/patterns.md | harbor, reconciliation, validation, concurrent-regeneration, trust-boundary, fail-closed | 2026-11-12 |
 | Verify HTTPS in framework Python on the Harbor Mac | tips/macos-python-collector-tls.md | macos, python, urllib, ssl | 2026-11-12 |
+| Measure dashboard JavaScript in a fresh browser | tips/measure-dashboard-javascript.md | nextjs, performance, playwright | 2026-11-12 |
