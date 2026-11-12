@@ -7,6 +7,10 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Replay Harbor original review catalogs without private narratives | tips/harbor-review-catalog-replay.md | harbor, reviews, pagination, provenance, privacy, clean-clone | 2026-11-12 |
+| Preserve Harbor review focus and count meaning | tips/harbor-review-focus-and-counts.md | harbor, reviews, accessibility, focus, provenance, pagination | 2026-11-12 |
+| Preserve typed Harbor daily-life evidence | tips/harbor-daily-life-evidence-display.md | harbor, provenance, staffing, transport, testing | 2026-11-12 |
+| Separate Harbor licensing facts from perks | tips/harbor-licensing-facts-in-ui.md | harbor, provenance, licensing, reviews, ui | 2026-11-12 |
 | Avoid persistent lexical bindings in agent-browser eval | tips/agent-browser-eval-scope.md | agent-browser, javascript, eval, browser, screenshots | 2026-11-12 |
 | Skills must live in global skill dirs | learnings/gotchas.md | skills, factory, configuration, droids, agents | 2026-02-07 |
 | macOS tempfile paths can flip between /var and /private/var | learnings/gotchas.md | macos, pathlib, tempfile, symlink, tests | 2026-03-15 |
@@ -178,3 +182,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | Reuse Next.js 16.4's existing development server | tips/next-dev-singleton-preview.md | harbor, nextjs, dev-server, browser, concurrency | 2026-11-12 |
 | Preserve the visible population when publishing review highlights | tips/review-sample-release.md | scoring, provenance, dates, reproducibility | 2026-11-12 |
 | [Share a global design skill](tips/shared-global-design-skill.md) | Install once for Codex and Droid | skills, taste, frontend | 2026-11-12 |
+| Preserve CMS nursing staffing periods and suppression | tips/harbor-cms-nursing-staffing.md | harbor, cms, ccn, staffing, suppression | 2026-11-12 |
+| Preserve Harbor review integration identity and counts | tips/harbor-review-integration-contracts.md | harbor, reviews, provenance, registry, aliases, clean-clone | 2026-11-12 |
