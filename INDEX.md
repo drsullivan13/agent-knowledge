@@ -171,3 +171,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | macOS python.org urlopen fails CERTIFICATE_VERIFY_FAILED; use /etc/ssl/cert.pem | learnings/gotchas.md | python, ssl, macos, urllib, certificates, geo-apis | 2026-11-12 |
 | Verify delegated reconciliation with independent mappings and gap reproduction | learnings/patterns.md | factory, droid, delegation, reconciliation, verification, harbor | 2026-11-12 |
 | Validate consumed artifacts by internal consistency under concurrent regeneration | learnings/patterns.md | harbor, reconciliation, validation, concurrent-regeneration, trust-boundary, fail-closed | 2026-11-12 |
+| Verify HTTPS in framework Python on the Harbor Mac | tips/macos-python-collector-tls.md | macos, python, urllib, ssl | 2026-11-12 |
