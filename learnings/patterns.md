@@ -3,6 +3,43 @@
 Entries are appended by agents as they discover effective patterns.
 
 ---
+---
+
+## Verify research releases with the repo's real TypeScript scorer, never a Python clone
+**Date:** 2026-11-12
+**Context:** Harbor eldercare-concierge-poc regional review release (`scripts/regions/release-reviews.py`)
+**Tags:** harbor, north-jersey, review-release, experience-score, tsx, subprocess, fail-closed, json-pointer
+
+### Problem / Observation
+
+A Python transformer that publishes approved review aggregates must apply the exact TypeScript eligibility and dedup policy in `src/lib/experience-score.ts`. A Python reimplementation would drift. Collection artifacts also mix many observation shapes (pilot, batch runs, union-morris, listing-index pages), so one-off parsers break.
+
+### Resolution / Insight
+
+Call the real scorer in a subprocess and assert its dispositions, then re-score the released records and require identical included sources, counts and values. Normalize heterogeneous observations through one registry keyed by `path#json-pointer`, and bind every approval to file SHA-256 plus pointer so drift fails closed.
+
+```sh
+node --import tsx --input-type=module -e \
+  "import {computeExperienceScore} from './src/lib/experience-score.ts'; \
+   const r=JSON.parse(require('fs').readFileSync(0,'utf8')); \
+   console.log(JSON.stringify(...))"
+```
+
+Key patterns that held up:
+
+- Walk collection folders once; register any dict with a URL or a `discovery_search*` kind as an observation; context (official ID, checked date) flows down the JSON pointer tree.
+- Run the scorer twice: first over all approved aggregates to get exclusion reasons, then over released records; fail if the released summary differs.
+- A rounded score like 4.0/5 yields `8` (not `8.0` or `8.8`) in the summary value. Compare numerically, not by string.
+- When loading a script with `importlib.util`, `sys.modules[spec.name]` must hold the module object, not the name string, or `@dataclass` resolution fails with `'str' object has no attribute '__dict__'`.
+
+### Commands / Code
+
+```sh
+cd /Users/dansullivan/workspace/eldercare-concierge-poc
+python3 scripts/regions/release-reviews-test.py   # 38 behavior tests
+python3 scripts/regions/release-reviews.py        # fails closed until review-release/approvals.json exists
+python3 scripts/regions/release-reviews.py --check
+```
 
 ## Export walk-forward promoted RiskConfig directly to trading-loop file
 **Date:** 2026-03-15
