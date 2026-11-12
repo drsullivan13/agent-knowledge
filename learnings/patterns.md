@@ -1367,3 +1367,12 @@ When a build command asserts a fixed row count (e.g. an `--expected-count` defau
 ## Visible-text extraction from HTML with stdlib HTMLParser
 
 To turn cached raw HTML into a FetchUrl-shaped markdown page without third-party libraries: subclass `html.parser.HTMLParser` with `convert_charrefs=True`. Maintain a hidden-element stack: push on `script/style/head/template/noscript`, the `hidden` attribute, `aria-hidden="true"`, or inline `display:none` / `visibility:hidden`; on `handle_endtag`, pop through the matching tag. Emit `\n\n` plus `#` times level for h1-h6, `\n` for block tags, `[text](url)` for anchors resolved with `urljoin`, and collapse whitespace in `handle_data`. Skip void elements (br, img, meta, ...) when pushing to the hidden stack or they corrupt nesting. On macOS, resolve the root before `Path.relative_to` because tempfile paths under /var resolve to /private/var (see gotchas).
+
+## Verify delegated reconciliation output with independent mappings and gap reproduction
+
+When a delegated agent builds a reconciliation or mapping tool, the coordinator's own check matters more than the delegate's report.
+
+1. Derive the expected mapping independently from the original sources before reviewing the output, with a small throwaway script. Compare it against the delegate's artifact. Agreement between the delegate's own generator and its tests is not evidence.
+2. Reproduce each fail-closed gap directly. Mutate the input in memory (wrong match basis, excluded status, wrong provider ID, altered address) and confirm the tool refuses. A green suite can still miss a missing guard.
+3. With concurrent workers editing the same snapshot, re-derive expectations at verification time. Counts and even record shapes can change mid-task (a `cms.ccn` detail block disappeared while `cms-<CCN>` IDs were published). Anchor identity checks to stable keys (IDs, crosswalk rows, retained source bytes) instead of fields another worker may restructure.
+4. Keep generated templates byte-identical on rerun (`--check` plus a second run reporting no changes) and assert hand-edited originals are unchanged by hash.

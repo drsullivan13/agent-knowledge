@@ -169,3 +169,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify Harbor market contracts end to end | tips/harbor-market-runtime-contracts.md | harbor, new-jersey, massachusetts, evidence, schemas, testing | 2026-11-12 |
 | Verify research releases with the repo's real TypeScript scorer | learnings/patterns.md | harbor, review-release, tsx, subprocess, fail-closed | 2026-11-12 |
 | macOS python.org urlopen fails CERTIFICATE_VERIFY_FAILED; use /etc/ssl/cert.pem | learnings/gotchas.md | python, ssl, macos, urllib, certificates, geo-apis | 2026-11-12 |
+| Verify delegated reconciliation with independent mappings and gap reproduction | learnings/patterns.md | factory, droid, delegation, reconciliation, verification, harbor | 2026-11-12 |
