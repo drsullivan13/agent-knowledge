@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Preserve task Undo across view changes and failed writes | tips/harbor-plan-task-undo.md | harbor, tasks, undo, notifications, persistence, playwright | 2026-11-12 |
 | Keep Harbor autocomplete scrolling and Escape inside the popup | tips/harbor-autocomplete-accessibility.md | harbor, ui-sdk, autocomplete, accessibility, keyboard, playwright | 2026-11-12 |
 | Keep Harbor amenity labels separate from source wording | tips/harbor-amenity-disclosures.md | harbor, amenities, provenance, accessibility, playwright | 2026-11-12 |
 | Replay Harbor original review catalogs without private narratives | tips/harbor-review-catalog-replay.md | harbor, reviews, pagination, provenance, privacy, clean-clone | 2026-11-12 |
