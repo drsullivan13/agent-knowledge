@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Check Harbor comparison columns on mobile | tips/harbor-compare-mobile-columns.md | harbor, comparison, mobile, playwright, reviews | 2026-11-13 |
 | Verify Harbor office coverage when the service area is unknown | tips/harbor-office-coverage-regression.md | harbor, office, coverage, playwright, github-actions | 2026-11-13 |
 | Verify a staged Next.js build with local cloned dependencies | tips/harbor-clean-index-build.md | git-index, macos, turbopack, clean-checkout | 2026-11-13 |
 | Scope description replay hashes to provider identity | tips/harbor-description-replay-boundaries.md | harbor, provenance, replay, identity, playwright | 2026-11-13 |
