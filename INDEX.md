@@ -7,6 +7,12 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Verify a staged Next.js build with local cloned dependencies | tips/harbor-clean-index-build.md | git-index, macos, turbopack, clean-checkout | 2026-11-13 |
+| Scope description replay hashes to provider identity | tips/harbor-description-replay-boundaries.md | harbor, provenance, replay, identity, playwright | 2026-11-13 |
+| Replay Harbor experience additions from immutable batches | tips/harbor-additive-experience-batches.md | harbor, review-release, immutable-inputs, provenance, scoring | 2026-11-13 |
+| Verify Harbor supplements without rebuilding shared snapshots | tips/harbor-supplemental-api-verification.md | harbor, provenance, normalization, api, tsx, public-replay | 2026-11-13 |
+| Reconcile Harbor Facebook counts before claiming new evidence | tips/harbor-facebook-release-counts.md | harbor, facebook, provenance, privacy, reconciliation, playwright | 2026-11-13 |
+| Validate fresh Harbor review releases and grouped links | tips/harbor-review-live-validation.md | harbor, reviews, cache, playwright, provenance, async-fixtures | 2026-11-13 |
 | Preserve task Undo across view changes and failed writes | tips/harbor-plan-task-undo.md | harbor, tasks, undo, notifications, persistence, playwright | 2026-11-12 |
 | Keep Harbor autocomplete scrolling and Escape inside the popup | tips/harbor-autocomplete-accessibility.md | harbor, ui-sdk, autocomplete, accessibility, keyboard, playwright | 2026-11-12 |
 | Keep Harbor amenity labels separate from source wording | tips/harbor-amenity-disclosures.md | harbor, amenities, provenance, accessibility, playwright | 2026-11-12 |
@@ -192,3 +198,7 @@ Scan this file first to avoid duplicating existing knowledge.
 | Compare incremental UI SDK imports | tips/harbor-ui-sdk-import-cost.md | ui-sdk, esbuild, bundle-size | 2026-11-12 |
 | Check native modal inertness before adopting SDK overlays | tips/ui-sdk-native-dialog-inertness.md | harbor, ui-sdk, toast, dialog, accessibility, portals, strict-mode | 2026-11-12 |
 | Stop the delegate, not just its shell wrapper | tips/droid-background-process-ownership.md | factory, droid, delegation, processes, concurrency, file-ownership | 2026-11-12 |
+| Separate Harbor care setting from location precision with a shared predicate | tips/harbor-location-setting-and-precision.md | harbor, location, geography, provenance, profiles, directions, testing | 2026-11-13 |
+| Keep Harbor profile evidence owned by one tab | tips/harbor-profile-tab-evidence-ownership.md | harbor, profiles, tabs, staffing, provenance, playwright | 2026-11-13 |
+| Release original Harbor summaries against exact review receipts | tips/harbor-original-review-summaries.md | harbor, reviews, rights, provenance, pagination, playwright | 2026-11-13 |
+| Keep Harbor scoring diagnostics out of public responses | tips/harbor-public-score-confidentiality.md | harbor, scoring, confidentiality, provenance, nextjs, testing | 2026-11-13 |
