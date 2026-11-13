@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Keep Harbor amenity labels separate from source wording | tips/harbor-amenity-disclosures.md | harbor, amenities, provenance, accessibility, playwright | 2026-11-12 |
 | Replay Harbor original review catalogs without private narratives | tips/harbor-review-catalog-replay.md | harbor, reviews, pagination, provenance, privacy, clean-clone | 2026-11-12 |
 | Preserve Harbor review focus and count meaning | tips/harbor-review-focus-and-counts.md | harbor, reviews, accessibility, focus, provenance, pagination | 2026-11-12 |
 | Preserve typed Harbor daily-life evidence | tips/harbor-daily-life-evidence-display.md | harbor, provenance, staffing, transport, testing | 2026-11-12 |
@@ -184,3 +185,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | [Share a global design skill](tips/shared-global-design-skill.md) | Install once for Codex and Droid | skills, taste, frontend | 2026-11-12 |
 | Preserve CMS nursing staffing periods and suppression | tips/harbor-cms-nursing-staffing.md | harbor, cms, ccn, staffing, suppression | 2026-11-12 |
 | Preserve Harbor review integration identity and counts | tips/harbor-review-integration-contracts.md | harbor, reviews, provenance, registry, aliases, clean-clone | 2026-11-12 |
+| Pilot official UI SDK Tabs without remounting research | tips/harbor-ui-sdk-tabs-pilot.md | harbor, ui-sdk, tabs, accessibility, bundle-size, strict-mode | 2026-11-12 |
+| Reset Harbor profile scrolling after the pane commits | tips/harbor-profile-tab-scroll.md | harbor, ui-sdk, tabs, scrolling, sticky, playwright | 2026-11-12 |
