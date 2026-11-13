@@ -212,3 +212,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Keep Harbor scoring diagnostics out of public responses | tips/harbor-public-score-confidentiality.md | harbor, scoring, confidentiality, provenance, nextjs, testing | 2026-11-13 |
 | Test a Harbor voice handshake | tips/harbor-browser-voice-handshake.md | openai, voice, webrtc, testing | 2026-11-13 |
 | Test private voice review across devices | tips/voice-lab-browser-review.md | harbor, playwright, webaudio, versioning | 2026-11-13 |
+| Match private Blob write preconditions to the stored representation | resolutions/vercel-blob-conditional-etag.md | vercel, blob, concurrency, compression | 2026-11-13 |
