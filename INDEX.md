@@ -209,3 +209,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Keep Harbor profile evidence owned by one tab | tips/harbor-profile-tab-evidence-ownership.md | harbor, profiles, tabs, staffing, provenance, playwright | 2026-11-13 |
 | Release original Harbor summaries against exact review receipts | tips/harbor-original-review-summaries.md | harbor, reviews, rights, provenance, pagination, playwright | 2026-11-13 |
 | Keep Harbor scoring diagnostics out of public responses | tips/harbor-public-score-confidentiality.md | harbor, scoring, confidentiality, provenance, nextjs, testing | 2026-11-13 |
+| Test a Harbor voice handshake | tips/harbor-browser-voice-handshake.md | openai, voice, webrtc, testing | 2026-11-13 |
