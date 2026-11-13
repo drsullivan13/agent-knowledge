@@ -187,3 +187,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Preserve Harbor review integration identity and counts | tips/harbor-review-integration-contracts.md | harbor, reviews, provenance, registry, aliases, clean-clone | 2026-11-12 |
 | Pilot official UI SDK Tabs without remounting research | tips/harbor-ui-sdk-tabs-pilot.md | harbor, ui-sdk, tabs, accessibility, bundle-size, strict-mode | 2026-11-12 |
 | Reset Harbor profile scrolling after the pane commits | tips/harbor-profile-tab-scroll.md | harbor, ui-sdk, tabs, scrolling, sticky, playwright | 2026-11-12 |
+| Compare incremental UI SDK imports | tips/harbor-ui-sdk-import-cost.md | ui-sdk, esbuild, bundle-size | 2026-11-12 |
