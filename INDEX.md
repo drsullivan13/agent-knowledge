@@ -189,3 +189,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | Pilot official UI SDK Tabs without remounting research | tips/harbor-ui-sdk-tabs-pilot.md | harbor, ui-sdk, tabs, accessibility, bundle-size, strict-mode | 2026-11-12 |
 | Reset Harbor profile scrolling after the pane commits | tips/harbor-profile-tab-scroll.md | harbor, ui-sdk, tabs, scrolling, sticky, playwright | 2026-11-12 |
 | Compare incremental UI SDK imports | tips/harbor-ui-sdk-import-cost.md | ui-sdk, esbuild, bundle-size | 2026-11-12 |
+| Check native modal inertness before adopting SDK overlays | tips/ui-sdk-native-dialog-inertness.md | harbor, ui-sdk, toast, dialog, accessibility, portals, strict-mode | 2026-11-12 |
+| Stop the delegate, not just its shell wrapper | tips/droid-background-process-ownership.md | factory, droid, delegation, processes, concurrency, file-ownership | 2026-11-12 |
