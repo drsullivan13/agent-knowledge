@@ -213,3 +213,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Test a Harbor voice handshake | tips/harbor-browser-voice-handshake.md | openai, voice, webrtc, testing | 2026-11-13 |
 | Test private voice review across devices | tips/voice-lab-browser-review.md | harbor, playwright, webaudio, versioning | 2026-11-13 |
 | Match private Blob write preconditions to the stored representation | resolutions/vercel-blob-conditional-etag.md | vercel, blob, concurrency, compression | 2026-11-13 |
+| Exercise Upstash REST Lua locally | tips/redis-eval-local-socket.md | redis, lua, upstash, rate-limit, testing | 2026-11-13 |
