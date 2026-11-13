@@ -9,6 +9,7 @@ Scan this file first to avoid duplicating existing knowledge.
 |-------|------|------|------|
 | Verify native OpenAI Live browser sessions | tips/openai-live-webrtc-transcript.md | openai, live, webrtc, transcripts | 2026-11-13 |
 | Provision private Vercel Blob for a Harbor lab | tips/harbor-private-lab-deployment.md | harbor, vercel, private-blob | 2026-11-13 |
+| Bound NJ residential discovery by host and exact licensed unit | tips/nj-residential-public-probe.md | nj, doh, facid, outreach, ssrf, privacy | 2026-11-13 |
 | Verify provider inquiry forms in their rendered frames | tips/harbor-care-inquiry-forms.md | harbor, contact-routes, playwright, iframe | 2026-11-13 |
 | Verify NJ inquiry contacts by care unit and purpose | tips/harbor-nj-inquiry-contacts.md | harbor, outreach, nj, phone, email | 2026-11-13 |
 | Calculate an outbound voice estimate by transport | tips/outbound-voice-carrier-estimate.md | voice, openai, live-api, twilio, sip, cost | 2026-11-13 |
@@ -210,3 +211,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Release original Harbor summaries against exact review receipts | tips/harbor-original-review-summaries.md | harbor, reviews, rights, provenance, pagination, playwright | 2026-11-13 |
 | Keep Harbor scoring diagnostics out of public responses | tips/harbor-public-score-confidentiality.md | harbor, scoring, confidentiality, provenance, nextjs, testing | 2026-11-13 |
 | Test a Harbor voice handshake | tips/harbor-browser-voice-handshake.md | openai, voice, webrtc, testing | 2026-11-13 |
+| Test private voice review across devices | tips/voice-lab-browser-review.md | harbor, playwright, webaudio, versioning | 2026-11-13 |
