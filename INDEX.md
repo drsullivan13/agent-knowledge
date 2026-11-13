@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Verify provider inquiry forms in their rendered frames | tips/harbor-care-inquiry-forms.md | harbor, contact-routes, playwright, iframe | 2026-11-13 |
 | Verify NJ inquiry contacts by care unit and purpose | tips/harbor-nj-inquiry-contacts.md | harbor, outreach, nj, phone, email | 2026-11-13 |
 | Calculate an outbound voice estimate by transport | tips/outbound-voice-carrier-estimate.md | voice, openai, live-api, twilio, sip, cost | 2026-11-13 |
 | Check Harbor comparison columns on mobile | tips/harbor-compare-mobile-columns.md | harbor, comparison, mobile, playwright, reviews | 2026-11-13 |
