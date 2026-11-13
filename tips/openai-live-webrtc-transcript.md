@@ -14,3 +14,7 @@ Exchange SDP with the native Live sessions endpoint. For browser QA, pair two na
 ### Commands / Code
 
 Browser channel: peer.createDataChannel("oai-events"). Server request: POST /v1/live/sessions with JSON {"session":{"model":"gpt-live-1"},"transport":{"type":"webrtc","sdp":offer}}; use response.transport.sdp as the answer. Transcript streams are session.input_transcript.delta and session.output_transcript.delta. Deduplicate event_id, use start_ms and end_ms to group fragments separately for each speaker, send session.close and wait for session.closed with a timeout. See https://developers.openai.com/api/docs/guides/voice-webrtc and https://developers.openai.com/api/docs/guides/live-conversations .
+
+### Production greeting verification
+
+A real GPT-Live-1 WebRTC session returned `context_injection_incomplete` when the browser sent `session.commentary.append` synchronously inside `session.started`. Deferring the one-time greeting for 2.5 seconds while keeping the microphone stream active produced an audible greeting and turns from both sides. Clear the timer on shutdown, skip the cue if speech already began, and preserve the connection if the server rejects only the greeting. Production Chrome verification used a synthetic receptionist connected through `AudioContext.createMediaStreamDestination()`, a decoded WAV and an active audio source. Inbound RTP byte counts plus both transcript roles verified the remote audio path.
