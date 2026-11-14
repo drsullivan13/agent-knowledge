@@ -218,3 +218,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Align the Live greeting with the selected family | tips/harbor-shared-scenario-opening.md | harbor, voice, scenarios, prompts, transcripts | 2026-11-13 |
 | Remove exact private outreach QA Blob | tips/harbor-outreach-blob-qa-cleanup.md | harbor, vercel, blob, outreach, qa | 2026-11-13 |
 | Verify both directions of browser voice in production | tips/harbor-voice-production-audio-qa.md | harbor, voice, qa, webrtc, audio | 2026-11-13 |
+| Verify the dashboard release without interrupting the local server | tips/harbor-dashboard-release-check.md | harbor, nextjs, playwright, vercel | 2026-11-13 |
