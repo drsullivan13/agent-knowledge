@@ -217,3 +217,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Preserve Safari voice request Origin | tips/webkit-origin-voice.md | safari, webkit, fetch, origin, webrtc | 2026-11-13 |
 | Align the Live greeting with the selected family | tips/harbor-shared-scenario-opening.md | harbor, voice, scenarios, prompts, transcripts | 2026-11-13 |
 | Remove exact private outreach QA Blob | tips/harbor-outreach-blob-qa-cleanup.md | harbor, vercel, blob, outreach, qa | 2026-11-13 |
+| Verify both directions of browser voice in production | tips/harbor-voice-production-audio-qa.md | harbor, voice, qa, webrtc, audio | 2026-11-13 |
