@@ -226,3 +226,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Reuse page paths in clinical evidence assembly | tips/clinical-page-provenance.md | python, provenance, performance | 2026-11-14 |
 | Verify Harbor outreach merge work without a timing claim | tips/harbor-outreach-merge-work-count.md | harbor, outreach, polling, serialization, equivalence, security | 2026-11-14 |
 | Keep Harbor submitted search identity local | tips/harbor-submitted-search-performance.md | harbor, react, search, performance, cancellation | 2026-11-14 |
+| Verify separate and corrected outreach commitments | tips/harbor-report-commitment-regressions.md | harbor, voice, report, outreach | 2026-11-14 |
