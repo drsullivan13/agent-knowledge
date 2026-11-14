@@ -36,6 +36,7 @@ Scan this file first to avoid duplicating existing knowledge.
 | Backtest entry snapshots should use ask (not midpoint) for YES taker fills | learnings/gotchas.md | kalshi, backtest, entry-price, bid-ask, taker, pnl | 2026-03-15 |
 | NCEI daily summary fetches should be batched per year | learnings/gotchas.md | ncei, noaa, backtest, pagination, limits, historical-data | 2026-03-15 |
 | Kalshi `get_markets` can reject `status=active` on some environments | learnings/gotchas.md | kalshi, api, markets, live-execution, error-handling | 2026-03-15 |
+| Check workspace bytes before PostgreSQL expands the revision | tips/harbor-workspace-byte-limits.md | harbor, supabase, postgres, jsonb, workspace, payload, timestamps | 2026-11-14 |
 | Kalshi order placement/cancel endpoints are portfolio-scoped | learnings/gotchas.md | kalshi, api, orders, transport, delete, compatibility | 2026-03-15 |
 | Python signal handlers + long `time.sleep()` can delay shutdown indefinitely | learnings/gotchas.md | python, signals, sleep, graceful-shutdown, sigint, sigterm | 2026-03-15 |
 | Terraform `templatefile` needs `$${VAR}` for literal shell expansion | learnings/gotchas.md | terraform, templatefile, user-data, bash, escaping | 2026-03-15 |
