@@ -219,3 +219,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Remove exact private outreach QA Blob | tips/harbor-outreach-blob-qa-cleanup.md | harbor, vercel, blob, outreach, qa | 2026-11-13 |
 | Verify both directions of browser voice in production | tips/harbor-voice-production-audio-qa.md | harbor, voice, qa, webrtc, audio | 2026-11-13 |
 | Verify the dashboard release without interrupting the local server | tips/harbor-dashboard-release-check.md | harbor, nextjs, playwright, vercel | 2026-11-13 |
+| Verify Supabase password changes and recovery sessions | tips/supabase-password-proof.md | supabase, auth, pkce, recovery | 2026-11-13 |
