@@ -221,3 +221,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify the dashboard release without interrupting the local server | tips/harbor-dashboard-release-check.md | harbor, nextjs, playwright, vercel | 2026-11-13 |
 | Verify Supabase password changes and recovery sessions | tips/supabase-password-proof.md | supabase, auth, pkce, recovery | 2026-11-13 |
 | Check a hosted Harbor email redirect | tips/harbor-supabase-redirect-check.md | supabase, auth, redirect, vercel | 2026-11-13 |
+| Measure rendered Harbor Realtime prompts | [tips/harbor-voice-prompt-tokens.md](tips/harbor-voice-prompt-tokens.md) | realtime, tokenizer, prompts | 2026-11-14 |
