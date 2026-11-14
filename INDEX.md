@@ -220,3 +220,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify both directions of browser voice in production | tips/harbor-voice-production-audio-qa.md | harbor, voice, qa, webrtc, audio | 2026-11-13 |
 | Verify the dashboard release without interrupting the local server | tips/harbor-dashboard-release-check.md | harbor, nextjs, playwright, vercel | 2026-11-13 |
 | Verify Supabase password changes and recovery sessions | tips/supabase-password-proof.md | supabase, auth, pkce, recovery | 2026-11-13 |
+| Check a hosted Harbor email redirect | tips/harbor-supabase-redirect-check.md | supabase, auth, redirect, vercel | 2026-11-13 |
