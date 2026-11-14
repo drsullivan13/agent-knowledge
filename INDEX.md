@@ -223,3 +223,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | Check a hosted Harbor email redirect | tips/harbor-supabase-redirect-check.md | supabase, auth, redirect, vercel | 2026-11-13 |
 | Measure rendered Harbor Realtime prompts | [tips/harbor-voice-prompt-tokens.md](tips/harbor-voice-prompt-tokens.md) | realtime, tokenizer, prompts | 2026-11-14 |
 | Reuse page paths in clinical evidence assembly | tips/clinical-page-provenance.md | python, provenance, performance | 2026-11-14 |
+| Verify Harbor outreach merge work without a timing claim | tips/harbor-outreach-merge-work-count.md | harbor, outreach, polling, serialization, equivalence, security | 2026-11-14 |
+| Keep Harbor submitted search identity local | tips/harbor-submitted-search-performance.md | harbor, react, search, performance, cancellation | 2026-11-14 |
