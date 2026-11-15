@@ -257,3 +257,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Crosswalk NJ nursing survey IDs | [tip](tips/harbor-nj-coreq-identifiers.md) | CoreQ, Medicaid, CCN | 2026-11-15 |
 | Stage a nursing identity bridge without migrating saved IDs | tips/harbor-staged-nursing-identity-bridge.md | harbor, nursing, identity, crosswalk, review-release | 2026-11-15 |
 | Review month at a timezone boundary | [tip](tips/harbor-review-month-boundary.md) | review dates, UTC, evidence | 2026-11-15 |
+| MyLivingChoice staff rows and stale DOH names | [gotcha](learnings/gotchas.md) | reviews, workforce, identity, nj-doh | 2026-11-15 |

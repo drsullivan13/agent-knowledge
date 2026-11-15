@@ -1869,3 +1869,13 @@ spec.loader.exec_module(module)
 ```
 
 Several Harbor `scripts/regions/*-test.py` files use `module_from_spec` without the registration; they work only because the loaded modules define no slots dataclasses. Add the `sys.modules` line as soon as the target module gains one.
+
+## MyLivingChoice score eligibility: staff rows and stale DOH names
+**Date:** 2026-11-15
+**Context:** Harbor, MyLivingChoice Google-republished aggregates, NJ DOH facility detail pages
+**Tags:** harbor, reviews, workforce, identity, nj-doh, mylivingchoice
+
+- A visible MyLivingChoice row can be a self-identified employee (CareOne at The Cupola, report 628747). Under docs/experience-score.md that makes the Google aggregate mix employee evidence inseparably: mark it ambiguous and do not score it.
+- The NJ DOH detail page can lag a rename. NJ61629 still shows "Atrium Post Acute Care Of Wayneview" while CMS 315291 and the operator use "Avalon Rehab and Care Center". Match on license, CCN, address, phone and beds, and disclose the old name.
+- Compare the Google place feature ID in the `!2m1!1s0x...:0x...` part of each review link to rule out a feed shared with a sibling page. Some listings show `0x0:` with no cell prefix.
+- DOH detail URL: `https://healthapps.nj.gov/facilities/fsFacilityDetails.aspx?item=<FacID>` (returns the licensed name, owner, beds and license expiry).
