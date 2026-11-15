@@ -260,3 +260,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | MyLivingChoice staff rows and stale DOH names | [gotcha](learnings/gotchas.md) | reviews, workforce, identity, nj-doh | 2026-11-15 |
 | Verify home-care service releases against the dashboard | [tip](tips/harbor-verify-office-service-releases.md) | office identity, source provenance, production API | 2026-11-15 |
 | Verify a historical CoreQ nursing survey fallback | [tip](tips/harbor-coreq-fiscal-year-fallback.md) | NJ DHS, CoreQ, fiscal year | 2026-11-15 |
+| CMS nursing council and participation facts | [tip](tips/cms-nursing-councils-and-participation.md) | CMS, CCN, councils | 2026-11-15 |
