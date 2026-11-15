@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Preserve reviewed office evidence when staging new public reviews | tips/harbor-review-intake-replay.md | harbor, review, registry, replay, provenance | 2026-11-14 |
 | Verify NJ ZCTA municipal containment without mailing-name inference | tips/nj-zcta-municipal-containment.md | nj, census, zcta, zip, geography, service-area, provenance | 2026-11-14 |
 | Verify the live NJ HCSF export total | tips/nj-hcsf-live-portal-total.md | nj, hcsf, registry, playwright | 2026-11-14 |
 | Audit Harbor HCSF reviews against published offices | tips/harbor-hcsf-review-denominators.md | harbor, hcsf, reviews, coverage, provenance, publication | 2026-11-14 |
