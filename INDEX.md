@@ -253,3 +253,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify annual client award identities | [tip](tips/annual-client-award-identity.md) | survey, branch identity, BAYADA | 2026-11-15 |
 | Resolve eligible office review URLs | [tip](tips/harbor-office-rating-source-ids.md) | source IDs, Google, exact office | 2026-11-15 |
 | Match franchise feedback to the ownership period | [tip](tips/harbor-franchise-ownership-period.md) | reviews, ownership, provenance | 2026-11-15 |
+| Clinical review pages with an observed CCN | [tip](tips/harbor-published-home-health-ccn.md) | CCN, home health, office identity | 2026-11-15 |
