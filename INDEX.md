@@ -246,3 +246,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Expand Harbor exact-office review coverage | tips/harbor-office-review-expansion.md | harbor, reviews, office identity, discovery | 2026-11-14 |
 | Verify NJ home-care survey, accreditation and payer sources | tips/harbor-branch-payer-source-checks.md | home care, payer directories, source identity | 2026-11-14 |
 | Verify a Harbor office accreditation release | tips/harbor-office-accreditation-release.md | accreditation, CHAP, ACHC, exact branch, isolated API tests | 2026-11-15 |
+| Verify NIHCA office identity and NJ directory category | [tip](tips/nihca-directory-branch-identity.md) | NIHCA, NJ, accreditation, directory | 2026-11-15 |
