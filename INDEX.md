@@ -7,7 +7,12 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Verify NJ ZCTA municipal containment without mailing-name inference | tips/nj-zcta-municipal-containment.md | nj, census, zcta, zip, geography, service-area, provenance | 2026-11-14 |
 | Verify the live NJ HCSF export total | tips/nj-hcsf-live-portal-total.md | nj, hcsf, registry, playwright | 2026-11-14 |
+| Audit Harbor HCSF reviews against published offices | tips/harbor-hcsf-review-denominators.md | harbor, hcsf, reviews, coverage, provenance, publication | 2026-11-14 |
+| Preserve field provenance through partial snapshot merges | tips/outreach-audit-field-provenance.md | harbor, outreach, audit, provenance, concurrency, reload, react | 2026-11-14 |
+| Verify Harbor outreach merge work without a timing claim | tips/harbor-outreach-merge-work-count.md | harbor, outreach, polling, serialization, equivalence, security | 2026-11-14 |
+| Verify Harbor dashboard account consent with the real hook | tips/harbor-account-dashboard-consent-tests.md | harbor, accounts, consent, demo-import, browser, esbuild, playwright | 2026-11-13 |
 | Verify native OpenAI Live browser sessions | tips/openai-live-webrtc-transcript.md | openai, live, webrtc, transcripts | 2026-11-13 |
 | Provision private Vercel Blob for a Harbor lab | tips/harbor-private-lab-deployment.md | harbor, vercel, private-blob | 2026-11-13 |
 | Bound NJ residential discovery by host and exact licensed unit | tips/nj-residential-public-probe.md | nj, doh, facid, outreach, ssrf, privacy | 2026-11-13 |
@@ -197,6 +202,7 @@ Scan this file first to avoid duplicating existing knowledge.
 | Validate consumed artifacts by internal consistency under concurrent regeneration | learnings/patterns.md | harbor, reconciliation, validation, concurrent-regeneration, trust-boundary, fail-closed | 2026-11-12 |
 | Verify HTTPS in framework Python on the Harbor Mac | tips/macos-python-collector-tls.md | macos, python, urllib, ssl | 2026-11-12 |
 | Measure dashboard JavaScript in a fresh browser | tips/measure-dashboard-javascript.md | nextjs, performance, playwright | 2026-11-12 |
+| Keep Harbor submitted search identity local | tips/harbor-submitted-search-performance.md | harbor, react, search, performance, cancellation | 2026-11-14 |
 | Run Harbor browser checks with installed Chrome | tips/harbor-playwright-system-chrome.md | harbor, playwright, chromium, chrome, macos, testing | 2026-11-12 |
 | Reuse Next.js 16.4's existing development server | tips/next-dev-singleton-preview.md | harbor, nextjs, dev-server, browser, concurrency | 2026-11-12 |
 | Preserve the visible population when publishing review highlights | tips/review-sample-release.md | scoring, provenance, dates, reproducibility | 2026-11-12 |
@@ -215,16 +221,18 @@ Scan this file first to avoid duplicating existing knowledge.
 | Test a Harbor voice handshake | tips/harbor-browser-voice-handshake.md | openai, voice, webrtc, testing | 2026-11-13 |
 | Test private voice review across devices | tips/voice-lab-browser-review.md | harbor, playwright, webaudio, versioning | 2026-11-13 |
 | Match private Blob write preconditions to the stored representation | resolutions/vercel-blob-conditional-etag.md | vercel, blob, concurrency, compression | 2026-11-13 |
+| Check new-session navigation against delayed archive responses | tips/voice-lab-new-session-qa.md | harbor, voice, browser, archive, navigation, consent, concurrency | 2026-11-13 |
 | Exercise Upstash REST Lua locally | tips/redis-eval-local-socket.md | redis, lua, upstash, rate-limit, testing | 2026-11-13 |
 | Preserve Safari voice request Origin | tips/webkit-origin-voice.md | safari, webkit, fetch, origin, webrtc | 2026-11-13 |
 | Align the Live greeting with the selected family | tips/harbor-shared-scenario-opening.md | harbor, voice, scenarios, prompts, transcripts | 2026-11-13 |
 | Remove exact private outreach QA Blob | tips/harbor-outreach-blob-qa-cleanup.md | harbor, vercel, blob, outreach, qa | 2026-11-13 |
 | Verify both directions of browser voice in production | tips/harbor-voice-production-audio-qa.md | harbor, voice, qa, webrtc, audio | 2026-11-13 |
 | Verify the dashboard release without interrupting the local server | tips/harbor-dashboard-release-check.md | harbor, nextjs, playwright, vercel | 2026-11-13 |
+| Bind Harbor workspace saves to account and exact revision | tips/harbor-workspace-cas.md | harbor, workspace, supabase, concurrency, accounts | 2026-11-13 |
 | Verify Supabase password changes and recovery sessions | tips/supabase-password-proof.md | supabase, auth, pkce, recovery | 2026-11-13 |
+| Compile browser hook harnesses with the project's JSX settings | tips/esbuild-stdin-react-test-harness.md | react, esbuild, tsx, playwright, jsx, hooks, testing | 2026-11-13 |
 | Check a hosted Harbor email redirect | tips/harbor-supabase-redirect-check.md | supabase, auth, redirect, vercel | 2026-11-13 |
 | Measure rendered Harbor Realtime prompts | [tips/harbor-voice-prompt-tokens.md](tips/harbor-voice-prompt-tokens.md) | realtime, tokenizer, prompts | 2026-11-14 |
 | Reuse page paths in clinical evidence assembly | tips/clinical-page-provenance.md | python, provenance, performance | 2026-11-14 |
-| Verify Harbor outreach merge work without a timing claim | tips/harbor-outreach-merge-work-count.md | harbor, outreach, polling, serialization, equivalence, security | 2026-11-14 |
-| Keep Harbor submitted search identity local | tips/harbor-submitted-search-performance.md | harbor, react, search, performance, cancellation | 2026-11-14 |
 | Verify separate and corrected outreach commitments | tips/harbor-report-commitment-regressions.md | harbor, voice, report, outreach | 2026-11-14 |
+| Mailto drafts need encodeURIComponent and an own-key guard on ID registries | tips/harbor-mailto-draft-encoding.md | harbor, mailto, json-registry, prototype-pollution, react, testing | 2026-11-14 |
