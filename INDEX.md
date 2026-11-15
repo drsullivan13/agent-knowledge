@@ -245,3 +245,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Find home-care review profiles missing from public city directories | tips/harbor-source-sitemap-office-discovery.md | harbor, home-care, sitemap, research | 2026-11-14 |
 | Expand Harbor exact-office review coverage | tips/harbor-office-review-expansion.md | harbor, reviews, office identity, discovery | 2026-11-14 |
 | Verify NJ home-care survey, accreditation and payer sources | tips/harbor-branch-payer-source-checks.md | home care, payer directories, source identity | 2026-11-14 |
+| Verify a Harbor office accreditation release | tips/harbor-office-accreditation-release.md | accreditation, CHAP, ACHC, exact branch, isolated API tests | 2026-11-15 |
