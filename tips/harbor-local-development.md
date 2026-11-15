@@ -62,5 +62,5 @@ The state tests rebuild retained products and require write access to the checko
 For research-only delegations, use Droid directly. Dan reserves `/poteto-mode` for coding tasks.
 
 ```sh
-droid exec --cwd "$PWD" "Research the following question. Return sources and findings. Do not edit files."
+droid exec --model auto --auto medium --cwd "$PWD" "Research the following question. Return sources and findings. Do not edit files."
 ```
