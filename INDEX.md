@@ -240,3 +240,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify separate and corrected outreach commitments | tips/harbor-report-commitment-regressions.md | harbor, voice, report, outreach | 2026-11-14 |
 | Mailto drafts need encodeURIComponent and an own-key guard on ID registries | tips/harbor-mailto-draft-encoding.md | harbor, mailto, json-registry, prototype-pollution, react, testing | 2026-11-14 |
 | importlib slots dataclass needs sys.modules registration before exec_module | learnings/gotchas.md | python, importlib, dataclass, slots, testing | 2026-11-15 |
+
+| NJ home-care registration and trade name matching | [tip](tips/harbor-state-registration-alias-bridge.md) | harbor, nj, registration, dba, review-matching | 2026-11-14 |
