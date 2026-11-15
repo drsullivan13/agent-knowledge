@@ -20,3 +20,16 @@ python3 -B research/north-jersey/home-care-accreditation-extension/replay.py --c
 node_modules/.bin/tsx --test tests/office-directory.test.ts tests/home-care-reviews*.test.ts
 node research/north-jersey/home-care-coverage/audit.cjs --self-test
 ```
+
+### Updating the regional catalog
+
+When the county evidence normalizer changes the regional catalog, two other releases track its file digest even when the provider IDs, scores and staffing metrics stay identical. Regenerate both and inspect their diffs.
+
+```sh
+python3 -B scripts/regions/normalize-nj.py
+python3 -B scripts/regions/build-region.py
+python3 -B scripts/regions/home-care-reviews.py
+python3 -B scripts/prepare-nursing-staffing.py
+python3 -B scripts/regions/home-care-reviews.py --check
+python3 -B scripts/prepare-nursing-staffing.py --check
+```
