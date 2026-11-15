@@ -58,3 +58,9 @@ python3 scripts/regions/cms_pos.py verify
 ```
 
 The state tests rebuild retained products and require write access to the checkout. The manifest-based runtime builder checks content hashes. If a concurrent collector expands a snapshot during verification, wait for its artifacts to settle and repeat the build and check together.
+
+For research-only delegations, use Droid directly. Dan reserves `/poteto-mode` for coding tasks.
+
+```sh
+droid exec --cwd "$PWD" "Research the following question. Return sources and findings. Do not edit files."
+```
