@@ -270,3 +270,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Home-care survey program populations | [tip](tips/harbor-mixed-survey-ranks.md) | Activated Insights, rank, year | 2026-11-15 |
 | Verify NJ assisted-living payer listings | [tip](tips/harbor-assisted-living-payer-schedule.md) | NJMMIS, NJ DOH, licensed unit | 2026-11-15 |
 | Medicaid history by service and organization | [tip](tips/harbor-medicaid-service-months.md) | HCPCS, NPI, Droid auto | 2026-11-15 |
+| Compare assembled Harbor markets across a refactor | [tip](tips/harbor-market-equivalence.md) | Harbor, equivalence | 2026-11-15 |
