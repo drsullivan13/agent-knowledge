@@ -267,3 +267,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | HHCAHPS cards and contact replay | [tip](tips/harbor-hhcahps-and-contact-replay.md) | CMS, survey, contact | 2026-11-15 |
 | Community interview programs | [tip](tips/harbor-community-interview-programs.md) | Lilisity, NJ DOH, selection | 2026-11-15 |
 | Add a post-directory campus | [tip](tips/harbor-post-directory-campus.md) | Harbor, CCRC, replay | 2026-11-15 |
+| Home-care survey program populations | [tip](tips/harbor-mixed-survey-ranks.md) | Activated Insights, rank, year | 2026-11-15 |
