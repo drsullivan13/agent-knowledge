@@ -1850,3 +1850,22 @@ urlopen(request, timeout=40, context=context)
 ```
 
 **Verification:** `scripts/regions/address-points.py collect` fetched 881 NJ geocoder responses after the fix; before it, all 881 retained bodies were `captureError` stubs.
+
+
+## importlib module_from_spec + slots dataclass fails without sys.modules registration
+**Date:** 2026-11-15
+**Context:** Loading a Python module with `importlib.util.spec_from_file_location` when the module defines `@dataclass(slots=True)` classes (eldercare-concierge-poc test harnesses).
+**Tags:** python, importlib, dataclass, slots, testing
+
+`spec.loader.exec_module(module)` raises `AttributeError: 'NoneType' object has no attribute '__dict__'` from `dataclasses._is_type` when the module defines a `slots=True` dataclass. The decorator looks up `sys.modules[cls.__module__]` and the module is not registered yet.
+
+Fix: register the module before executing it.
+
+```python
+spec = importlib.util.spec_from_file_location("my_module", path)
+module = importlib.util.module_from_spec(spec)
+sys.modules[spec.name] = module
+spec.loader.exec_module(module)
+```
+
+Several Harbor `scripts/regions/*-test.py` files use `module_from_spec` without the registration; they work only because the loaded modules define no slots dataclasses. Add the `sys.modules` line as soon as the target module gains one.
