@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Validate Harbor coverage counts by run and provider | tips/harbor-import-counts.md | harbor, research, import, performance | 2026-11-15 |
 | Verify a mailing-only registry record through the saved shortlist | tips/harbor-mailing-only-saved-agency.md | harbor, home-care, PO box, radius, shortlist, playwright | 2026-11-14 |
 | Verify agency reach and actual family actions independently | tips/harbor-home-care-office-verification.md | home-care, service-area, ZIP, outreach, reviews | 2026-11-14 |
 | Preserve reviewed office evidence when staging new public reviews | tips/harbor-review-intake-replay.md | harbor, review, registry, replay, provenance | 2026-11-14 |
