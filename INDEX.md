@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Verify the live NJ HCSF export total | tips/nj-hcsf-live-portal-total.md | nj, hcsf, registry, playwright | 2026-11-14 |
 | Verify native OpenAI Live browser sessions | tips/openai-live-webrtc-transcript.md | openai, live, webrtc, transcripts | 2026-11-13 |
 | Provision private Vercel Blob for a Harbor lab | tips/harbor-private-lab-deployment.md | harbor, vercel, private-blob | 2026-11-13 |
 | Bound NJ residential discovery by host and exact licensed unit | tips/nj-residential-public-probe.md | nj, doh, facid, outreach, ssrf, privacy | 2026-11-13 |
