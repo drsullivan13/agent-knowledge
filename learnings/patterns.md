@@ -1387,3 +1387,11 @@ Context: Harbor `scripts/regions/facebook-batch.py` validates the trusted `resea
 - Rebuild correctness belongs to the generator's own test suite (`facebook-kit-test.py`); consumers should not duplicate it.
 
 Tags: harbor, reconciliation, validation, concurrent-regeneration, trust-boundary, fail-closed
+
+
+## Match county directory offices to HP registry by exact three-field review
+
+When cross-matching a government agency directory to a license registry, parse every office block first (address lines as anchors, name may be inherited from the preceding block), then generate candidates from phone, house-number+city, and strong-name signals, and never auto-promote. Review each office manually: shared phones across branches (Caliber, Visiting Angels), co-located unrelated firms (181 New Road, 7 Glenwood Ave), and brand-name matches at wrong addresses are the common false positives. Treat portal `Active` status as suspect when the listed expiration date already elapsed, and carry that conflict as a structured caveat instead of asserting eligibility. Preserve expired-registration rows as research evidence but keep them out of active supply.
+
+Tags: harbor, research, registry-matching, provenance, new-jersey, home-care
+Date: 2026-11-14
