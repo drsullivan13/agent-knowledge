@@ -266,3 +266,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | NJMMIS office license roster | [tip](tips/njmmis-license-roster.md) | NJMMIS, NPI, registration | 2026-11-15 |
 | HHCAHPS cards and contact replay | [tip](tips/harbor-hhcahps-and-contact-replay.md) | CMS, survey, contact | 2026-11-15 |
 | Community interview programs | [tip](tips/harbor-community-interview-programs.md) | Lilisity, NJ DOH, selection | 2026-11-15 |
+| Add a post-directory campus | [tip](tips/harbor-post-directory-campus.md) | Harbor, CCRC, replay | 2026-11-15 |
