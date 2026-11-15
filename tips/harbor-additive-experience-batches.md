@@ -33,6 +33,14 @@ The workflow wrapper can reject the release transformer's scorer subprocess with
 
 Changing `src/data/regional-markets.json` also invalidates the input checksum in `src/data/nursing-staffing.json`. Before rebuilding that dependent artifact, compare `prepare-nursing-staffing.py`'s result against the current artifact and require that only `inputs` changes. Clinical provider records must remain identical.
 
+### Dedicated residence proof and exact runtime deltas
+
+On 2026-11-15, `careUnitCorroboration` added a narrow way to prove that an observed dedicated memory-care residence is the identical sole state-licensed assisted-living residence. It does not change `compatible_unit` for memory care or respite. Bind the proof and both operator and regulatory witnesses through the immutable batch and compiler receipts. Check all included and CMS-only runtime siblings at the address, including non-nursing categories. Mutation tests must rebind hashes to prove semantic rejection, not just checksum rejection.
+
+The actual runtime snapshot has `runtimeProviders` and `inputHashes`, not `catalogProviders`. Invoke it with `node --import tsx tests/nj-experience-acquisition.test.ts --snapshot 2026-11-15`. Compare every provider record, not only aggregate score counts. Preserve separate registry duplicates and assert the exact sole aggregate recipient.
+
+Changing the release validator invalidates `research/north-jersey/review-catalog-editorial/overlay.json` and `release-fingerprint.json`. Before `python3 -B research/north-jersey/review-catalog-editorial/build.py --write-public-receipts`, compare an in-memory `build()` with the current overlay and require unchanged page decisions, rows, text, and source receipts. Register manually imported dataclass modules in `sys.modules` before `exec_module`.
+
 ### Avoid testing a different agent's server
 
 Fixed ports collide in a shared workspace. A failed server launch followed by a passing HTTP request can hit another checkout. Use Next.js 16.4.6's OS-assigned port and verify the actual `Local` URL and `Ready` output before running Playwright:

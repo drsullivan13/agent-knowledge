@@ -26,7 +26,7 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify Harbor office coverage when the service area is unknown | tips/harbor-office-coverage-regression.md | harbor, office, coverage, playwright, github-actions | 2026-11-13 |
 | Verify a staged Next.js build with local cloned dependencies | tips/harbor-clean-index-build.md | git-index, macos, turbopack, clean-checkout | 2026-11-13 |
 | Scope description replay hashes to provider identity | tips/harbor-description-replay-boundaries.md | harbor, provenance, replay, identity, playwright | 2026-11-13 |
-| Replay Harbor experience additions from immutable batches | tips/harbor-additive-experience-batches.md | harbor, review-release, immutable-inputs, provenance, scoring | 2026-11-13 |
+| Replay Harbor experience additions from immutable batches | tips/harbor-additive-experience-batches.md | harbor, review-release, immutable-inputs, provenance, scoring, care-unit, runtime | 2026-11-15 |
 | Verify Harbor supplements without rebuilding shared snapshots | tips/harbor-supplemental-api-verification.md | harbor, provenance, normalization, api, tsx, public-replay | 2026-11-13 |
 | Reconcile Harbor Facebook counts before claiming new evidence | tips/harbor-facebook-release-counts.md | harbor, facebook, provenance, privacy, reconciliation, playwright | 2026-11-13 |
 | Validate fresh Harbor review releases and grouped links | tips/harbor-review-live-validation.md | harbor, reviews, cache, playwright, provenance, async-fixtures | 2026-11-13 |
@@ -262,3 +262,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify a historical CoreQ nursing survey fallback | [tip](tips/harbor-coreq-fiscal-year-fallback.md) | NJ DHS, CoreQ, fiscal year | 2026-11-15 |
 | CMS nursing council and participation facts | [tip](tips/cms-nursing-councils-and-participation.md) | CMS, CCN, councils | 2026-11-15 |
 | Franchise review source counts and shared testimonials | [tip](tips/franchise-review-source-counts.md) | franchises, reviews, deduplication | 2026-11-15 |
+| ArcGIS distance buffer over-counts without outSR=4326 | learnings/gotchas.md | arcgis, featureserver, buffer, outSR, transit | 2026-11-15 |

@@ -1879,3 +1879,10 @@ Several Harbor `scripts/regions/*-test.py` files use `module_from_spec` without 
 - The NJ DOH detail page can lag a rename. NJ61629 still shows "Atrium Post Acute Care Of Wayneview" while CMS 315291 and the operator use "Avalon Rehab and Care Center". Match on license, CCN, address, phone and beds, and disclose the old name.
 - Compare the Google place feature ID in the `!2m1!1s0x...:0x...` part of each review link to rule out a feed shared with a sibling page. Some listings show `0x0:` with no cell prefix.
 - DOH detail URL: `https://healthapps.nj.gov/facilities/fsFacilityDetails.aspx?item=<FacID>` (returns the licensed name, owner, beds and license expiry).
+
+## ArcGIS FeatureServer distance buffer over-counts unless outSR is set
+**Date:** 2026-11-15
+**Context:** NJ TRANSIT Single Point Bus Stops layer (services6.arcgis.com/M0t0HPE53pFK525U, native SR 102711 State Plane feet)
+**Tags:** arcgis, featureserver, buffer, distance, outSR, transit, harbor
+
+A point query with `geometry={"x":lng,"y":lat,"spatialReference":{"wkid":4326}}`, `inSR=4326`, `distance=0.25`, and `units=esriSRUnit_StatuteMile` returned 114 records with `returnCountOnly=true` or `returnGeometry=false`. Only 12 of them were within 0.25 mi by haversine; the rest reached 0.82 mi. Adding `returnGeometry=true&outSR=4326` returned exactly the 12, which matched the local haversine count on 11 of 11 facilities. For radius counts, use `outSR=4326` or compute haversine locally over a full download (POST batches of 1,000 `objectIds` with `outSR=4326`). Long GET objectIds URLs return 404 through FetchUrl, so use urllib POST with `/etc/ssl/cert.pem`.
