@@ -242,3 +242,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | importlib slots dataclass needs sys.modules registration before exec_module | learnings/gotchas.md | python, importlib, dataclass, slots, testing | 2026-11-15 |
 
 | NJ home-care registration and trade name matching | [tip](tips/harbor-state-registration-alias-bridge.md) | harbor, nj, registration, dba, review-matching | 2026-11-14 |
+| Find home-care review profiles missing from public city directories | tips/harbor-source-sitemap-office-discovery.md | harbor, home-care, sitemap, research | 2026-11-14 |
