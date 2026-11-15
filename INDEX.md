@@ -263,3 +263,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | CMS nursing council and participation facts | [tip](tips/cms-nursing-councils-and-participation.md) | CMS, CCN, councils | 2026-11-15 |
 | Franchise review source counts and shared testimonials | [tip](tips/franchise-review-source-counts.md) | franchises, reviews, deduplication | 2026-11-15 |
 | ArcGIS distance buffer over-counts without outSR=4326 | learnings/gotchas.md | arcgis, featureserver, buffer, outSR, transit | 2026-11-15 |
+| NJMMIS office license roster | [tip](tips/njmmis-license-roster.md) | NJMMIS, NPI, registration | 2026-11-15 |
