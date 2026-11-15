@@ -268,3 +268,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Community interview programs | [tip](tips/harbor-community-interview-programs.md) | Lilisity, NJ DOH, selection | 2026-11-15 |
 | Add a post-directory campus | [tip](tips/harbor-post-directory-campus.md) | Harbor, CCRC, replay | 2026-11-15 |
 | Home-care survey program populations | [tip](tips/harbor-mixed-survey-ranks.md) | Activated Insights, rank, year | 2026-11-15 |
+| Verify NJ assisted-living payer listings | [tip](tips/harbor-assisted-living-payer-schedule.md) | NJMMIS, NJ DOH, licensed unit | 2026-11-15 |
