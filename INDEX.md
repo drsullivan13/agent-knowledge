@@ -264,3 +264,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Franchise review source counts and shared testimonials | [tip](tips/franchise-review-source-counts.md) | franchises, reviews, deduplication | 2026-11-15 |
 | ArcGIS distance buffer over-counts without outSR=4326 | learnings/gotchas.md | arcgis, featureserver, buffer, outSR, transit | 2026-11-15 |
 | NJMMIS office license roster | [tip](tips/njmmis-license-roster.md) | NJMMIS, NPI, registration | 2026-11-15 |
+| HHCAHPS cards and contact replay | [tip](tips/harbor-hhcahps-and-contact-replay.md) | CMS, survey, contact | 2026-11-15 |
