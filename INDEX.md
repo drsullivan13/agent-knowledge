@@ -251,3 +251,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Client survey disclosure scope | [tips/client-survey-display-scope.md](tips/client-survey-display-scope.md) | listen360, reviews, coverage | 2026-11-15 |
 | HHS home-care history | [tips/hhs-home-care-history.md](tips/hhs-home-care-history.md) | hhs, medicaid, npi | 2026-11-15 |
 | Verify annual client award identities | [tip](tips/annual-client-award-identity.md) | survey, branch identity, BAYADA | 2026-11-15 |
+| Resolve eligible office review URLs | [tip](tips/harbor-office-rating-source-ids.md) | source IDs, Google, exact office | 2026-11-15 |
