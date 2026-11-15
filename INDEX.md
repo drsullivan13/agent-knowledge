@@ -250,3 +250,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Overture office discovery | [tips/overture-office-discovery.md](tips/overture-office-discovery.md) | overture, parquet, office-identity | 2026-11-15 |
 | Client survey disclosure scope | [tips/client-survey-display-scope.md](tips/client-survey-display-scope.md) | listen360, reviews, coverage | 2026-11-15 |
 | HHS home-care history | [tips/hhs-home-care-history.md](tips/hhs-home-care-history.md) | hhs, medicaid, npi | 2026-11-15 |
+| Verify annual client award identities | [tip](tips/annual-client-award-identity.md) | survey, branch identity, BAYADA | 2026-11-15 |
