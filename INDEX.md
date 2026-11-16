@@ -273,3 +273,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Medicaid history by service and organization | [tip](tips/harbor-medicaid-service-months.md) | HCPCS, NPI, Droid auto | 2026-11-15 |
 | Compare assembled Harbor markets across a refactor | [tip](tips/harbor-market-equivalence.md) | Harbor, equivalence | 2026-11-15 |
 | Verify an in-home rehearsal across both Harbor apps | [tip](tips/harbor-home-care-rehearsal-qa.md) | outreach, personas, profile | 2026-11-15 |
+| Compare Harbor CI timings without changing the workload | tips/harbor-ci-selection-measurements.md | harbor, ci, performance, test-selection, coreq, sql | 2026-11-16 |
