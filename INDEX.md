@@ -277,3 +277,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify an in-home rehearsal across both Harbor apps | [tip](tips/harbor-home-care-rehearsal-qa.md) | outreach, personas, profile | 2026-11-15 |
 | Compare Harbor CI timings without changing the workload | tips/harbor-ci-selection-measurements.md | harbor, ci, performance, test-selection, coreq, sql | 2026-11-16 |
 | Validate staged Bun and Oxlint hooks | tips/staged-bunx-oxlint.md | git, bunx, oxlint, lint-staged | 2026-11-16 |
+| Verify agency description withdrawals on iOS | tips/harbor-ios-description-withdrawals.md | Harbor, editorial review, offline, App Intents | 2026-11-24 |
