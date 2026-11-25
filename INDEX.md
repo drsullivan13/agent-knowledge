@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Compare a P7 operator lead to the original NJ business registration | tips/harbor-p7-office-identity.md | NJ, HCSF, first-party, registry, XLSX, P7 | 2026-11-24 |
 | Keep Harbor mobile profiles intact during public directory refresh | tips/harbor-mobile-reviewed-office-sync.md | harbor, ios, supabase, directory, registration, profiles, tests | 2026-11-24 |
 | Run native Harbor QA across a CoreSimulator version mismatch | tips/harbor-native-simulator-qa.md | harbor, swiftui, ios, xcodebuild, simctl, axe | 2026-11-24 |
 | Validate Harbor coverage counts by run and provider | tips/harbor-import-counts.md | harbor, research, import, performance | 2026-11-15 |
