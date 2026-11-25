@@ -7,10 +7,16 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Verify reviewed Harbor web office description publication | tips/harbor-reviewed-web-description-publication.md | harbor, descriptions, publication, provenance, cards, tests | 2026-11-25 |
 | Compare NJ registration currency across statewide exports | tips/harbor-registry-refresh-exceptions.md | NJ, HCSF, duplicates, expiry, editorial | 2026-11-24 |
 | Compare a P7 operator lead to the original NJ business registration | tips/harbor-p7-office-identity.md | NJ, HCSF, first-party, registry, XLSX, P7 | 2026-11-24 |
+| Integrate the native Harbor public directory with exact ZIP evidence | tips/harbor-native-public-directory.md | harbor, swift, ios, directory, canonical-ids, service-area, pagination, concurrency | 2026-11-24 |
 | Keep Harbor mobile profiles intact during public directory refresh | tips/harbor-mobile-reviewed-office-sync.md | harbor, ios, supabase, directory, registration, profiles, tests | 2026-11-24 |
 | Run native Harbor QA across a CoreSimulator version mismatch | tips/harbor-native-simulator-qa.md | harbor, swiftui, ios, xcodebuild, simctl, axe | 2026-11-24 |
+| Keep outreach test frames live while controlling periodic polls | tips/harbor-outreach-clock-render-delivery.md | harbor, outreach, playwright, clock, raf, render, storage, backoff | 2026-11-16 |
+| Verify a Facebook keyboard-test consolidation | tips/harbor-facebook-keyboard-audit.md | harbor, facebook, tests, keyboard, regression, performance | 2026-11-16 |
+| Reproduce Harbor mobile navigation startup races | tips/harbor-mobile-startup-navigation.md | harbor, mobile, navigation, hydration, inert, playwright | 2026-11-16 |
+| Reproduce Harbor browser tests outside macOS | tips/harbor-ci-browser-portability.md | harbor, ci, linux, playwright, docker | 2026-11-16 |
 | Validate Harbor coverage counts by run and provider | tips/harbor-import-counts.md | harbor, research, import, performance | 2026-11-15 |
 | Verify a mailing-only registry record through the saved shortlist | tips/harbor-mailing-only-saved-agency.md | harbor, home-care, PO box, radius, shortlist, playwright | 2026-11-14 |
 | Verify agency reach and actual family actions independently | tips/harbor-home-care-office-verification.md | home-care, service-area, ZIP, outreach, reviews | 2026-11-14 |
@@ -141,18 +147,14 @@ Scan this file first to avoid duplicating existing knowledge.
 | Kalshi event lookups nest gas markets under `event.markets` | learnings/gotchas.md | kalshi, gas, api, events, diagnostics, lambda | 2026-05-16 |
 | Latest AMI data sources can force unrelated EC2 replacement in Lambda-only Terraform plans | learnings/gotchas.md | terraform, aws, ec2, ami, lambda, plan, deployment | 2026-05-16 |
 | Terraform destroy may leave a Secrets Manager secret in a recovery window | learnings/gotchas.md | terraform, aws, secretsmanager, ecr, destroy, teardown, recovery-window | 2026-09-05 |
-
 | Browser contact fields may be populated despite blank text snapshots | learnings/tools.md | cua, browser, forms, screenshots, verification | 2026-09-05 |
 | ESPN fantasy history can omit roster data needed for bench tiebreaks | learnings/gotchas.md | espn, fantasy-football, boxscore, roster, bench, tiebreak, history | 2026-09-05 |
 | SwiftUI alerts must not share one binding across root and sheet presenters | learnings/gotchas.md | swiftui, alerts, sheets, presentation, ui-tests | 2026-09-21 |
-
 | Fresh agents can expose newly installed connector tools | learnings/tools.md | codex, plugins, gmail, subagents, stale-tools | 2026-09-05 |
-
 | Herdr and Droid integration setup | tips/herdr-droid-setup.md | herdr, droid, factory, hooks, skills, terminal, configuration | 2026-09-05 |
 | Herdr and OpenCode version-aware configuration | tips/herdr-opencode-versions.md | herdr, opencode, plugins, version, config, validation | 2026-09-05 |
 | Droid reports duplicate skills when `.factory` links back to `.agents` | learnings/gotchas.md | factory, droid, skills, diagnostics, symlinks, configuration | 2026-09-05 |
 | Diagnose Vercel runtime, asset, and Git authentication failures separately | resolutions/vercel-runtime-assets-github-auth.md | vercel, deployment, environment-variables, secrets, chromium, orb, cdn, github, gh, authentication, ssh | 2026-09-06 |
-
 | X article browser access can succeed after web fetch 403 | learnings/tools.md | x, twitter, browser, cua, articles, digest | 2026-09-07 |
 | Paper Boy deadline policy and throwaway output isolation | learnings/gotchas.md | paper-boy, deadline, auth, zoneinfo, testing, temporary-state | 2026-09-07 |
 | Paper Boy quiet-day discovery gates before feed I/O | learnings/patterns.md | paper-boy, discovery, rss, atom, sqlite, quiet-day, httpx, testing | 2026-09-07 |
@@ -181,13 +183,10 @@ Scan this file first to avoid duplicating existing knowledge.
 | Rolling daily averages should exclude the current partial day | learnings/gotchas.md | swift, statistics, averages, calendar, partial-day, swiftui | 2026-09-21 |
 | Personal Team installation can succeed before the phone trusts the profile | learnings/tools.md | ios, xcode, provisioning, devicectl, sandbox | 2026-09-21 |
 | Inspect Xcode-optimized app icon PNGs | learnings/tools.md | ios, pngcrush, app-icon, xcode | 2026-09-21 |
-
 | Plain SwiftUI list buttons need an explicit hit region | learnings/gotchas.md | swiftui, button, contentShape, accessibility, ui-tests | 2026-09-21 |
 | Verify insurance AI source vintages and denominators | tips/insurance-ai-source-vintages.md | insurance, research, naic, bls, source-provenance | 2026-11-02 |
-
 | [Claims gap evidence](tips/claims-gap-evidence.md) | Separate payment errors, expertise attribution, controls and residual commercial gap | insurance, research, audits |
 | Separate book-roll data exchange from policy conversion | tips/insurance-book-roll-research.md | insurance, book-roll, book-transfer, research | 2026-11-06 |
-
 | [Local PDF runtime](tips/local-pdf-runtime.md) | Bundled Python and visual PDF verification on macOS | pdf, reportlab, runtime |
 | Artifact Tool finalization and PDF export fallback | tips/presentation-export-fallback.md | presentations, artifact-tool, pdf, runtime, soffice | 2026-11-06 |
 | Trace a claims mistake to the actual payment in the court record | tips/claims-gap-evidence.md | insurance, flood, evidence, pitch | 2026-11-08 |
@@ -199,7 +198,6 @@ Scan this file first to avoid duplicating existing knowledge.
 | [Restore a missing PDF photo-credit link](tips/pdf-photo-credit-links.md) | Verify and repair image source links in exported slide PDFs | pdf, pypdf, links |
 | [Verify Citizens Florida signed agreements](tips/citizens-procurement-signed-agreements.md) | Resolve public contract JSON to signed scope, prices and permissions | procurement, insurance, json |
 | Install Claude Code/Cursor plugins (pstack) into Droid | learnings/tools.md | factory, droid, plugins, skills, pstack, cursor, marketplace | 2026-11-12 |
-
 | Run Harbor locally on this Mac | tips/harbor-local-development.md | harbor, node, npm, local-development | 2026-11-12 |
 | Coordinate Harbor coding work with Droid | tips/harbor-local-development.md | harbor, droid, orchestration | 2026-11-12 |
 | Verify North Jersey source layers and registry scope | tips/harbor-local-development.md | cms, new-jersey, geography, verification | 2026-11-12 |
@@ -213,6 +211,7 @@ Scan this file first to avoid duplicating existing knowledge.
 | Keep Harbor submitted search identity local | tips/harbor-submitted-search-performance.md | harbor, react, search, performance, cancellation | 2026-11-14 |
 | Run Harbor browser checks with installed Chrome | tips/harbor-playwright-system-chrome.md | harbor, playwright, chromium, chrome, macos, testing | 2026-11-12 |
 | Reuse Next.js 16.4's existing development server | tips/next-dev-singleton-preview.md | harbor, nextjs, dev-server, browser, concurrency | 2026-11-12 |
+| Verify CoreQ card identity and navigation | tips/harbor-coreq-card-boundaries.md | harbor, CoreQ, CCN, cards, client-bundle, reviews | 2026-11-15 |
 | Preserve the visible population when publishing review highlights | tips/review-sample-release.md | scoring, provenance, dates, reproducibility | 2026-11-12 |
 | [Share a global design skill](tips/shared-global-design-skill.md) | Install once for Codex and Droid | skills, taste, frontend | 2026-11-12 |
 | Preserve CMS nursing staffing periods and suppression | tips/harbor-cms-nursing-staffing.md | harbor, cms, ccn, staffing, suppression | 2026-11-12 |
@@ -245,7 +244,6 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify separate and corrected outreach commitments | tips/harbor-report-commitment-regressions.md | harbor, voice, report, outreach | 2026-11-14 |
 | Mailto drafts need encodeURIComponent and an own-key guard on ID registries | tips/harbor-mailto-draft-encoding.md | harbor, mailto, json-registry, prototype-pollution, react, testing | 2026-11-14 |
 | importlib slots dataclass needs sys.modules registration before exec_module | learnings/gotchas.md | python, importlib, dataclass, slots, testing | 2026-11-15 |
-
 | NJ home-care registration and trade name matching | [tip](tips/harbor-state-registration-alias-bridge.md) | harbor, nj, registration, dba, review-matching | 2026-11-14 |
 | Find home-care review profiles missing from public city directories | tips/harbor-source-sitemap-office-discovery.md | harbor, home-care, sitemap, research | 2026-11-14 |
 | Expand Harbor exact-office review coverage | tips/harbor-office-review-expansion.md | harbor, reviews, office identity, discovery | 2026-11-14 |
@@ -276,9 +274,12 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify NJ assisted-living payer listings | [tip](tips/harbor-assisted-living-payer-schedule.md) | NJMMIS, NJ DOH, licensed unit | 2026-11-15 |
 | Medicaid history by service and organization | [tip](tips/harbor-medicaid-service-months.md) | HCPCS, NPI, Droid auto | 2026-11-15 |
 | Compare assembled Harbor markets across a refactor | [tip](tips/harbor-market-equivalence.md) | Harbor, equivalence | 2026-11-15 |
+| Synchronize Harbor keyboard activation with navigation focus | tips/harbor-keyboard-navigation-focus.md | harbor, keyboard, focus, playwright | 2026-11-15 |
 | Verify an in-home rehearsal across both Harbor apps | [tip](tips/harbor-home-care-rehearsal-qa.md) | outreach, personas, profile | 2026-11-15 |
 | Compare Harbor CI timings without changing the workload | tips/harbor-ci-selection-measurements.md | harbor, ci, performance, test-selection, coreq, sql | 2026-11-16 |
 | Validate staged Bun and Oxlint hooks | tips/staged-bunx-oxlint.md | git, bunx, oxlint, lint-staged | 2026-11-16 |
+| Verify an embedded consultation calendar | tips/verify-consultation-availability.md | booking, timezone, highlevel, calendar | 2026-11-16 |
 | Verify agency description withdrawals on iOS | tips/harbor-ios-description-withdrawals.md | Harbor, editorial review, offline, App Intents | 2026-11-24 |
 | Check agency website license conflicts | tips/harbor-agency-license-conflicts.md | Harbor, NJ HCSF, branch identity | 2026-11-24 |
 | Verify reviewed Harbor copy on compact search cards | tips/harbor-reviewed-card-projection.md | Harbor, editorial, search projection | 2026-11-25 |
+| Evidence rules for Harbor home-care office publication decisions | tips/harbor-office-publication-evidence-rules.md | harbor, editorial, publication, evidence, NJ, HCSF, provenance, decisions | 2026-11-25 |
