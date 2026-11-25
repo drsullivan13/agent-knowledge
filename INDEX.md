@@ -284,3 +284,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify reviewed Harbor copy on compact search cards | tips/harbor-reviewed-card-projection.md | Harbor, editorial, search projection | 2026-11-25 |
 | Evidence rules for Harbor home-care office publication decisions | tips/harbor-office-publication-evidence-rules.md | harbor, editorial, publication, evidence, NJ, HCSF, provenance, decisions | 2026-11-25 |
 | tips/census-geocoder-street-suffix.md | Reconcile street-suffix differences via Census onelineaddress geocoder before calling it a conflict |
+| Find the live Harbor dev server and give full tsc minutes | tips/harbor-live-server-and-tsc-timing.md | harbor, nextjs, dev-server, tsc, typecheck, agent-browser, verification | 2026-11-25 |
