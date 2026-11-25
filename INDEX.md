@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Keep Harbor mobile profiles intact during public directory refresh | tips/harbor-mobile-reviewed-office-sync.md | harbor, ios, supabase, directory, registration, profiles, tests | 2026-11-24 |
 | Run native Harbor QA across a CoreSimulator version mismatch | tips/harbor-native-simulator-qa.md | harbor, swiftui, ios, xcodebuild, simctl, axe | 2026-11-24 |
 | Validate Harbor coverage counts by run and provider | tips/harbor-import-counts.md | harbor, research, import, performance | 2026-11-15 |
 | Verify a mailing-only registry record through the saved shortlist | tips/harbor-mailing-only-saved-agency.md | harbor, home-care, PO box, radius, shortlist, playwright | 2026-11-14 |
