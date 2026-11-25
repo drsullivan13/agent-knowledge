@@ -278,3 +278,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Compare Harbor CI timings without changing the workload | tips/harbor-ci-selection-measurements.md | harbor, ci, performance, test-selection, coreq, sql | 2026-11-16 |
 | Validate staged Bun and Oxlint hooks | tips/staged-bunx-oxlint.md | git, bunx, oxlint, lint-staged | 2026-11-16 |
 | Verify agency description withdrawals on iOS | tips/harbor-ios-description-withdrawals.md | Harbor, editorial review, offline, App Intents | 2026-11-24 |
+| Check agency website license conflicts | tips/harbor-agency-license-conflicts.md | Harbor, NJ HCSF, branch identity | 2026-11-24 |
