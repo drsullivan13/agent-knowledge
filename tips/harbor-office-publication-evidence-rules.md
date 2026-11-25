@@ -1,6 +1,6 @@
 ## Evidence rules for Harbor home-care office publication decisions
 **Date:** 2026-11-25
-**Context:** Harbor editorial pipeline; North Jersey HP office description audits (decision-5.json batches)
+**Context:** Harbor editorial pipeline; North Jersey HP office description audits (decision-5/6.json batches)
 **Tags:** harbor, editorial, publication, evidence, NJ, HCSF, provenance, decisions
 
 ### Problem / Observation
@@ -20,6 +20,8 @@ Publication requires all four: exact HTTPS operator page, confident name/DBA, ad
 - A retained indexed first-party document can support narrowly-scoped copy even when the live URL later 404s, if the reason states that explicitly (Elite HomeCare 2019 brochure PDF).
 - Hold reasons must name the specific unresolved bridge (entity, unit, registration), never "no info found".
 
+- **Shared multi-office sites can still bridge one branch**: when the operator's contact page names the exact trade name at the exact registered street (Nova Home Care & Staffing, "Red Bank NJ Office", 821 Broad Street, Shrewsbury) on the same site that describes the services, the operator+address bridge is met even though services are site-wide; the contact page text ("contact us to discuss our services") ties them. This overturned an earlier stricter hold that demanded a branch-distinct program.
+- **TLS cert mismatch or live 503/DNS failure does not force a hold** when fresh indexed first-party content (same assignment's research fetch) gives the exact address and concrete tasks; publish with the reason explicitly stating live verification failed (bethjaneheart.com TLS mismatch, tendrilhealthcareservices.com 503). Extends the retained-PDF rule to unreachable live sites.
 ### Commands / Code
 
 ```sh
