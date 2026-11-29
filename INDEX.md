@@ -294,3 +294,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Bind multi-shift office replies to the leased shift | tips/first-week-office-reply-fixtures.md | harbor, postgres, leases, regression | 2026-11-29 |
 | Verify JavaScript emitted by Harbor agent consent | [tip](tips/harbor-edge-approval-script.md) | Deno, browser, MCP | 2026-11-29 |
 | Recover a throttled PostgREST CI image pull | [tip](tips/harbor-postgrest-ci-registry.md) | Docker, PostgREST, CI | 2026-11-29 |
+| Isolate an Xcode account failure from a device build | tips/xcode-account-credentials-device-build.md | Xcode, TestFlight, signing, keychain, unsigned build | 2026-11-29 |
