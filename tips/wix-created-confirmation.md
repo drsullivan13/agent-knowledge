@@ -11,3 +11,11 @@ Keep the scoped service/slot-matched creation reference as provisional evidence 
 
 ### Commands / Code
 Run the offline transition fixtures from Harbor: `node --import tsx --test --test-name-pattern='CREATED' tests/public-form-worker.test.ts`. They cover both the late affirmative receipt without an on-page reference and the permanently pending shell.
+
+### Pending page deadline
+
+A pending DOM result can reach its last poll while Playwright is still reading the matched response body. Wait once using the observer's bounded `reference()` before returning fallback pending evidence, then recheck the page origin. Without that wait the browser can close with a valid receipt still in flight. To reproduce against the synthetic route only:
+
+```sh
+for i in {1..12}; do node --test --test-name-pattern='CREATED' scripts/public-form/wellcare.test.mjs || break; done
+```
