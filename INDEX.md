@@ -307,3 +307,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Connect personal assistants to the selected Harbor consultation | [tip](tips/harbor-mcp-consultation-review.md) | MCP, auth, consultation | 2026-11-29 |
 | Package the signed development build for an offline phone | [tip](tips/harbor-development-ipa.md) | iOS, distribution | 2026-11-29 |
 | Verify actionable branch and pilot consultation controls | [tip](tips/harbor-pilot-consultation-actions.md) | concierge, booking, QA | 2026-11-29 |
+| Verify first-time consultation continuity | [tip](tips/harbor-new-family-consultation-qa.md) | signup, consultation, QA | 2026-11-29 |
