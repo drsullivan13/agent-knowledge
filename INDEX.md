@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Normalize hour-only AM/PM before PostgreSQL time casts | tips/postgres-hour-only-clock-labels.md | postgres, time, am-pm, timezone, dst, scheduling | 2026-11-29 |
 | Verify reviewed Harbor web office description publication | tips/harbor-reviewed-web-description-publication.md | harbor, descriptions, publication, provenance, cards, tests | 2026-11-25 |
 | Compare NJ registration currency across statewide exports | tips/harbor-registry-refresh-exceptions.md | NJ, HCSF, duplicates, expiry, editorial | 2026-11-24 |
 | Compare a P7 operator lead to the original NJ business registration | tips/harbor-p7-office-identity.md | NJ, HCSF, first-party, registry, XLSX, P7 | 2026-11-24 |
