@@ -288,3 +288,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Find the live Harbor dev server and give full tsc minutes | tips/harbor-live-server-and-tsc-timing.md | harbor, nextjs, dev-server, tsc, typecheck, agent-browser, verification | 2026-11-25 |
 | Compare a signing certificate team to Xcode | [tip](tips/xcode-signing-team-certificate.md) | Xcode, team OU, provisioning | 2026-11-29 |
 | Authenticate stateful Twilio form callbacks without trusting the request URL | tips/twilio-form-callback-authentication.md | twilio, voice, webhook, hmac, sha1, idempotency, deno | 2026-11-29 |
+| Schedule one first-week digest per NJ local day | [tip](tips/postgres-daily-digest-publication.md) | PostgreSQL, timezone, outbox | 2026-11-29 |
