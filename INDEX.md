@@ -296,3 +296,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Recover a throttled PostgREST CI image pull | [tip](tips/harbor-postgrest-ci-registry.md) | Docker, PostgREST, CI | 2026-11-29 |
 | Isolate an Xcode account failure from a device build | tips/xcode-account-credentials-device-build.md | Xcode, TestFlight, signing, keychain, unsigned build | 2026-11-29 |
 | Install a Personal Team build on a connected iPhone | tips/xcode-personal-team-physical-iphone.md | Xcode, devicectl, iPhone, provisioning, Personal Team | 2026-11-29 |
+| Time the guest care search and verify a real consultation calendar | [tip](tips/harbor-guest-calendar-qa.md) | iOS, onboarding, scheduling | 2026-11-29 |
