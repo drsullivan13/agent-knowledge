@@ -318,3 +318,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | `codex exec --ignore-user-config` still loads plugin MCP servers | learnings/gotchas.md | codex, mcp, plugins, exec, isolation, stderr | 2026-11-29 |
 | Verify a Harbor tool response in Claude iOS | [tip](tips/harbor-claude-mobile-mcp-receipt.md) | ios, mcp, claude, harbor | 2026-11-29 |
 | Verify first-party Harbor MCP identity and in-chat sending | [tip](tips/harbor-first-party-mcp-checks.md) | harbor, mcp, oauth, qa | 2026-11-29 |
+
+| Verify Harbor office reply routing across web and Edge | tips/harbor-consultation-reply-routing.md | MCP, reply, routing | 2026-11-29 |
