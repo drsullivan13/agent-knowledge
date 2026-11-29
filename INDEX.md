@@ -300,3 +300,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Exercise pending signup in an isolated simulator | [tip](tips/harbor-confirmation-ui-fixture.md) | iOS, URLProtocol, signup | 2026-11-29 |
 | Match Harbor mobile's native editorial style | tips/harbor-mobile-editorial-style.md | harbor, swiftui, ios, design, style, serif, coastline | 2026-11-29 |
 | Launch installed personal agents from Harbor | [tip](tips/harbor-native-agent-routes.md) | iOS, universal links, agents | 2026-11-29 |
+| Diagnose a single office in ZIP search | [tip](tips/harbor-chatham-service-search.md) | iOS, Chatham, coverage | 2026-11-29 |
