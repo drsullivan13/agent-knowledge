@@ -32,3 +32,13 @@ node_modules/.bin/tsx --test tests/mcp-server.test.ts
 ```
 
 The advertised duration follows the 168-hour interval in the consultation_office_reply migration, measured from link issue, never from the response timestamp.
+
+### Returning families across booking channels
+
+Use harbor_consultation_summary with bookings read access when the family does not remember the office or channel. The existing outreachBookingState projection determines confirmed managed times and callback-window status. For the North Jersey public forms the worker's timezone is America/New_York. Verify empty, non-applicable, partial, and all-source failures through the MCP transport:
+
+```sh
+node_modules/.bin/tsx --test tests/mcp-server.test.ts tests/mcp-account-tools.test.ts
+```
+
+The office update RPC uses the authenticated owner's session. The scheduler ledger must filter by user_id, while the form ledger must filter by owner_id. Fetch 21 to return at most 20 with truthful has_more per channel.
