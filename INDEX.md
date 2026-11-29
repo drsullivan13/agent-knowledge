@@ -14,6 +14,7 @@ Scan this file first to avoid duplicating existing knowledge.
 | Compare a P7 operator lead to the original NJ business registration | tips/harbor-p7-office-identity.md | NJ, HCSF, first-party, registry, XLSX, P7 | 2026-11-24 |
 | Integrate the native Harbor public directory with exact ZIP evidence | tips/harbor-native-public-directory.md | harbor, swift, ios, directory, canonical-ids, service-area, pagination, concurrency | 2026-11-24 |
 | Keep Harbor mobile profiles intact during public directory refresh | tips/harbor-mobile-reviewed-office-sync.md | harbor, ios, supabase, directory, registration, profiles, tests | 2026-11-24 |
+| Prove a native iOS copy action byte-for-byte with a fixture-backed XCUITest | tips/harbor-selected-office-handoff-uitest.md | harbor, swiftui, xcuitest, fixtures, urlprotocol, pasteboard, xcresult | 2026-11-29 |
 | Run native Harbor QA across a CoreSimulator version mismatch | tips/harbor-native-simulator-qa.md | harbor, swiftui, ios, xcodebuild, simctl, axe | 2026-11-24 |
 | Keep outreach test frames live while controlling periodic polls | tips/harbor-outreach-clock-render-delivery.md | harbor, outreach, playwright, clock, raf, render, storage, backoff | 2026-11-16 |
 | Verify a Facebook keyboard-test consolidation | tips/harbor-facebook-keyboard-audit.md | harbor, facebook, tests, keyboard, regression, performance | 2026-11-16 |
