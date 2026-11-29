@@ -304,3 +304,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Typecheck Harbor iOS sources without a simulator build | tips/harbor-swiftc-typecheck-no-simulator.md | harbor, swift, ios, typecheck, main-actor, xcode, synchronized-groups | 2026-11-29 |
 | Verify editable personal-agent drafts | [tip](tips/ios-agent-draft-composer.md) | iOS, universal links, composer | 2026-11-29 |
 | Verify calendars in a ZIP-specific care brief | [tip](tips/harbor-zip-brief-calendars.md) | iOS, intake, coverage | 2026-11-29 |
+| Connect personal assistants to the selected Harbor consultation | [tip](tips/harbor-mcp-consultation-review.md) | MCP, auth, consultation | 2026-11-29 |
