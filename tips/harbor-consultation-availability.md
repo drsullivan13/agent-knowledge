@@ -18,3 +18,13 @@ From the web checkout, run:
 ```sh
 node_modules/.bin/tsx --test tests/mcp-public-consultation.test.ts tests/consultation-ledger.test.ts tests/linked-consultations-ui.test.ts tests/mcp-account-tools.test.ts
 ```
+
+### Native handoff acceptance
+
+In HarborMobile, run the production public QA with an exported synthetic Madison brief:
+
+```sh
+python3 scripts/first-week-qa/live_agent_consultation.py --brief /private/tmp/harbor-madison-compact.txt --provider-id north-jersey-hp-hp0104400 --zip 07928 --synthetic-public-case
+```
+
+Feed the iOS text verbatim to the model. Restrict the available tools in the client configuration. A selected office already has an ID, so a fresh assistant can prepare directly without searching. Compare the family-visible message with submission_request, the actual standard-send template; contact_request is an editable draft with different wording.
