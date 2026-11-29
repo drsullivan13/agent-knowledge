@@ -290,3 +290,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Compare a signing certificate team to Xcode | [tip](tips/xcode-signing-team-certificate.md) | Xcode, team OU, provisioning | 2026-11-29 |
 | Authenticate stateful Twilio form callbacks without trusting the request URL | tips/twilio-form-callback-authentication.md | twilio, voice, webhook, hmac, sha1, idempotency, deno | 2026-11-29 |
 | Schedule one first-week digest per NJ local day | [tip](tips/postgres-daily-digest-publication.md) | PostgreSQL, timezone, outbox | 2026-11-29 |
+| Exercise Harbor first-week fulfillment without calling real offices | [tip](tips/harbor-first-week-fulfillment-qa.md) | harbor, attendance, qa | 2026-11-29 |
