@@ -18,3 +18,7 @@ curl -sS https://eldercare-concierge-one.vercel.app/api/mcp -H 'Accept: applicat
 cd HarborMobile
 deno test --no-lock --allow-net=127.0.0.1 --allow-read scripts/first-week-qa/consultation_send_test.ts
 ```
+
+### Fresh-chat history
+
+With a verified booking-read grant, `harbor_get_office_updates` reads `public.consultation_updates` using the owner's database session. The request's winning handoff is needed for send authority, not for account history. In the original schema, unanswered requests lack a send timestamp. The latest-20 ordering uses the winning ticket's issue time and then a stable request ID tie-breaker. A visible office response takes precedence for ordering. Run `deno test --no-lock --allow-net=127.0.0.1 --allow-read scripts/first-week-qa/consultation_send_test.ts` in HarborMobile to check access and expiry together.
