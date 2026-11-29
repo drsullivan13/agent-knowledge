@@ -292,3 +292,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Schedule one first-week digest per NJ local day | [tip](tips/postgres-daily-digest-publication.md) | PostgreSQL, timezone, outbox | 2026-11-29 |
 | Exercise Harbor first-week fulfillment without calling real offices | [tip](tips/harbor-first-week-fulfillment-qa.md) | harbor, attendance, qa | 2026-11-29 |
 | Bind multi-shift office replies to the leased shift | tips/first-week-office-reply-fixtures.md | harbor, postgres, leases, regression | 2026-11-29 |
+| Verify JavaScript emitted by Harbor agent consent | [tip](tips/harbor-edge-approval-script.md) | Deno, browser, MCP | 2026-11-29 |
