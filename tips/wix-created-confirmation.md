@@ -19,3 +19,9 @@ A pending DOM result can reach its last poll while Playwright is still reading t
 ```sh
 for i in {1..12}; do node --test --test-name-pattern='CREATED' scripts/public-form/wellcare.test.mjs || break; done
 ```
+
+When the pending receipt screen is already visible, Playwright may still be reading the matching booking-create response. Before returning pending, await the adapter's bounded network.reference() once if no verified network evidence is ready, then recheck the page origin. Preserve the pending status for a CREATED receipt. To reproduce on a synthetic provider page:
+
+```sh
+node --test --test-name-pattern='a CREATED Wix booking retains' scripts/public-form/wellcare.test.mjs
+```
