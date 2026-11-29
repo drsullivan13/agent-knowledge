@@ -1,0 +1,20 @@
+## Verify a Harbor tool response in the Claude iOS client
+**Date:** 2026-11-29
+**Context:** Harbor native app to Claude public consultation connector
+**Tags:** ios, mcp, claude, xcuitest, harbor
+
+### Problem / Observation
+
+The user message already contains the fallback review URL. Finding that URL after sending does not establish that Claude used Harbor. Reactivating the Claude app from another XCTest can open an empty composer even when the previous conversation was saved.
+
+### Resolution / Insight
+
+Submit the authorized synthetic request once. If interrupted, open the existing office conversation from the Claude sidebar. Verify the assistant's response includes the prepared subject, office, ZIP and canonical review link. Keep the signed-in consumer client test separate from Codex's structured MCP event check and any approved delivery test.
+
+### Commands / Code
+
+From the iOS checkout, replay the exported synthetic native brief against Codex. The test checks both live MCP calls, the returned draft and the hosted review destination.
+
+```sh
+python3 scripts/first-week-qa/live_agent_consultation.py --brief /tmp/harbor-model-qa/phone-brief.txt --provider-id north-jersey-hp-hp0104400 --zip 07928 --synthetic-public-case
+```

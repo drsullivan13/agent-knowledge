@@ -315,3 +315,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify public and managed consultation entry separately | [tip](tips/harbor-guest-consultation-qa.md) | mobile, consultation, QA | 2026-11-29 |
 | Distinguish native agent fallback controls | [tip](tips/harbor-agent-fallback-accessibility.md) | SwiftUI, XCTest, accessibility | 2026-11-29 |
 | `codex exec --ignore-user-config` still loads plugin MCP servers | learnings/gotchas.md | codex, mcp, plugins, exec, isolation, stderr | 2026-11-29 |
+| Verify a Harbor tool response in Claude iOS | [tip](tips/harbor-claude-mobile-mcp-receipt.md) | ios, mcp, claude, harbor | 2026-11-29 |
