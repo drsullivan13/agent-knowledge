@@ -42,3 +42,11 @@ node_modules/.bin/tsx --test tests/mcp-server.test.ts tests/mcp-account-tools.te
 ```
 
 The office update RPC uses the authenticated owner's session. The scheduler ledger must filter by user_id, while the form ledger must filter by owner_id. Fetch 21 to return at most 20 with truthful has_more per channel.
+
+### Export confirmed consultations for personal calendars
+
+Read harbor_consultation_summary, then pass exactly one bookingId (managed) or publicFormJobId (form) to harbor_get_consultation_calendar. The form export requires an upcoming confirmed owned row with a receipt and a supported office. Repeated exports preserve the UID; compare office and time as well when an agency issued a separate invitation. Test both ledger namespaces and download-vs-delivery behavior locally:
+
+```sh
+node_modules/.bin/tsx --test tests/consultation-invite.test.ts tests/mcp-account-tools.test.ts
+```
