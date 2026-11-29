@@ -311,3 +311,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify ZIP-aware consultation navigation | [tip](tips/harbor-zip-aware-consultation-qa.md) | Chatham, app, QA | 2026-11-29 |
 | Check consultation action visibility after a ZIP search | [tip](tips/harbor-consultation-action-visibility.md) | iOS, UX, QA | 2026-11-29 |
 | Preserve an editable assistant-prepared consultation window | [tip](tips/harbor-prepared-window.md) | consultation, MCP, DST | 2026-11-29 |
+| Verify an agent-prepared consultation window | [tip](tips/harbor-consultation-window-qa.md) | MCP, consultation, datetime | 2026-11-29 |
