@@ -298,3 +298,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Install a Personal Team build on a connected iPhone | tips/xcode-personal-team-physical-iphone.md | Xcode, devicectl, iPhone, provisioning, Personal Team | 2026-11-29 |
 | Time the guest care search and verify a real consultation calendar | [tip](tips/harbor-guest-calendar-qa.md) | iOS, onboarding, scheduling | 2026-11-29 |
 | Exercise pending signup in an isolated simulator | [tip](tips/harbor-confirmation-ui-fixture.md) | iOS, URLProtocol, signup | 2026-11-29 |
+| Match Harbor mobile's native editorial style | tips/harbor-mobile-editorial-style.md | harbor, swiftui, ios, design, style, serif, coastline | 2026-11-29 |
