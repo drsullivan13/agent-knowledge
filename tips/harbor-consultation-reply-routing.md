@@ -22,3 +22,13 @@ deno test --no-lock --allow-net=127.0.0.1 --allow-read scripts/first-week-qa/con
 ### Fresh-chat history
 
 With a verified booking-read grant, `harbor_get_office_updates` reads `public.consultation_updates` using the owner's database session. The request's winning handoff is needed for send authority, not for account history. In the original schema, unanswered requests lack a send timestamp. The latest-20 ordering uses the winning ticket's issue time and then a stable request ID tie-breaker. A visible office response takes precedence for ordering. Run `deno test --no-lock --allow-net=127.0.0.1 --allow-read scripts/first-week-qa/consultation_send_test.ts` in HarborMobile to check access and expiry together.
+
+### Distinguish an empty history from no office reply
+
+The SQL visibility check uses the private link's issuance deadline, including for an already recorded reply. A direct email to the family bypasses that link. Verify the owner-scoped MCP response retains reply_visibility for both populated and empty results:
+
+```sh
+node_modules/.bin/tsx --test tests/mcp-server.test.ts
+```
+
+The advertised duration follows the 168-hour interval in the consultation_office_reply migration, measured from link issue, never from the response timestamp.
