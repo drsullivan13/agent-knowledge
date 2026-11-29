@@ -285,3 +285,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Evidence rules for Harbor home-care office publication decisions | tips/harbor-office-publication-evidence-rules.md | harbor, editorial, publication, evidence, NJ, HCSF, provenance, decisions | 2026-11-25 |
 | tips/census-geocoder-street-suffix.md | Reconcile street-suffix differences via Census onelineaddress geocoder before calling it a conflict |
 | Find the live Harbor dev server and give full tsc minutes | tips/harbor-live-server-and-tsc-timing.md | harbor, nextjs, dev-server, tsc, typecheck, agent-browser, verification | 2026-11-25 |
+| Compare a signing certificate team to Xcode | [tip](tips/xcode-signing-team-certificate.md) | Xcode, team OU, provisioning | 2026-11-29 |
