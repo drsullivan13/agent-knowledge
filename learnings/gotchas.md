@@ -1886,3 +1886,22 @@ Several Harbor `scripts/regions/*-test.py` files use `module_from_spec` without 
 **Tags:** arcgis, featureserver, buffer, distance, outSR, transit, harbor
 
 A point query with `geometry={"x":lng,"y":lat,"spatialReference":{"wkid":4326}}`, `inSR=4326`, `distance=0.25`, and `units=esriSRUnit_StatuteMile` returned 114 records with `returnCountOnly=true` or `returnGeometry=false`. Only 12 of them were within 0.25 mi by haversine; the rest reached 0.82 mi. Adding `returnGeometry=true&outSR=4326` returned exactly the 12, which matched the local haversine count on 11 of 11 facilities. For radius counts, use `outSR=4326` or compute haversine locally over a full download (POST batches of 1,000 `objectIds` with `outSR=4326`). Long GET objectIds URLs return 404 through FetchUrl, so use urllib POST with `/etc/ssl/cert.pem`.
+
+## `codex exec --ignore-user-config` still loads plugin MCP servers
+**Date:** 2026-11-29
+**Context:** Isolated live MCP acceptance runs (Harbor first-week QA)
+**Tags:** codex, mcp, plugins, exec, isolation, stderr
+
+### Problem / Observation
+`--ignore-user-config` skips `~/.codex/config.toml`, but cached/remote plugins (`~/.codex/plugins/cache/...`) still inject their own MCP servers. A failing unrelated plugin server logs `codex_mcp::rmcp_client: MCP server startup failed` on stderr. Also, `codex_otel::auth_storage` logs a WARN with `credential_kind="mcp" ... secure_error=` on every keyring miss, which naive `mcp.*error` regexes misread as an MCP failure.
+
+### Resolution / Insight
+Add `--disable plugins --disable remote_plugin --disable apps` alongside `-c mcp_servers.<name>.url=...` and `enabled_tools`. Parse stderr as `TIMESTAMP LEVEL target:`. Fail on WARN/ERROR from targets containing `mcp`, or on ERROR lines mentioning MCP. Exclude `codex_otel::auth_storage`.
+
+### Commands / Code
+```sh
+codex exec --ephemeral --skip-git-repo-check -s read-only --ignore-user-config --ignore-rules --json \
+  --disable plugins --disable remote_plugin --disable apps \
+  -c 'mcp_servers.harbor.url="https://…/mcp"' -c 'mcp_servers.harbor.enabled_tools=["find_care","prepare_consultation"]' -
+```
+See HarborMobile `scripts/first-week-qa/live_agent_consultation.py`.
