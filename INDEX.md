@@ -293,3 +293,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Exercise Harbor first-week fulfillment without calling real offices | [tip](tips/harbor-first-week-fulfillment-qa.md) | harbor, attendance, qa | 2026-11-29 |
 | Bind multi-shift office replies to the leased shift | tips/first-week-office-reply-fixtures.md | harbor, postgres, leases, regression | 2026-11-29 |
 | Verify JavaScript emitted by Harbor agent consent | [tip](tips/harbor-edge-approval-script.md) | Deno, browser, MCP | 2026-11-29 |
+| Recover a throttled PostgREST CI image pull | [tip](tips/harbor-postgrest-ci-registry.md) | Docker, PostgREST, CI | 2026-11-29 |
