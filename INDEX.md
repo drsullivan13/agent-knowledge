@@ -320,3 +320,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify first-party Harbor MCP identity and in-chat sending | [tip](tips/harbor-first-party-mcp-checks.md) | harbor, mcp, oauth, qa | 2026-11-29 |
 
 | Verify Harbor office reply routing across web and Edge | tips/harbor-consultation-reply-routing.md | MCP, reply, routing | 2026-11-29 |
+| Replay Harbor NPPES office identity from registry input | tips/harbor-nppes-registration-replay.md | NPPES, hash, registry, contact overlay | 2026-11-29 |
