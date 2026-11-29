@@ -19,3 +19,11 @@ PLAYWRIGHT_BASE_URL=http://127.0.0.1:4396 \
 PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
 npx playwright test tests/e2e/regional-search.spec.ts --grep='restored NJ' --reporter=list
 ```
+
+### Verify regional MCP leads
+
+The find_care tool keeps exact ZIP matches in offices and fills unused capacity with regional_leads. Use 07928 for combined results, 07009 for regional-only results, and 07999 for postal-point-only geography. County overlap alone cannot establish an office serves an address. Check the exact service area statement and its source in published_service_area.
+
+```sh
+node_modules/.bin/tsx --test tests/mcp-public-consultation.test.ts
+```
