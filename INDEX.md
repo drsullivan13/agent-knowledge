@@ -303,3 +303,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Diagnose a single office in ZIP search | [tip](tips/harbor-chatham-service-search.md) | iOS, Chatham, coverage | 2026-11-29 |
 | Typecheck Harbor iOS sources without a simulator build | tips/harbor-swiftc-typecheck-no-simulator.md | harbor, swift, ios, typecheck, main-actor, xcode, synchronized-groups | 2026-11-29 |
 | Verify editable personal-agent drafts | [tip](tips/ios-agent-draft-composer.md) | iOS, universal links, composer | 2026-11-29 |
+| Verify calendars in a ZIP-specific care brief | [tip](tips/harbor-zip-brief-calendars.md) | iOS, intake, coverage | 2026-11-29 |
