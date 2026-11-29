@@ -30,3 +30,18 @@ try {
   await browser.close();
 }
 ```
+
+### Mobile weekly calendar
+
+A mobile viewport shows week navigation. The desktop adapter expects month navigation. In mobile Playwright QA, choose an available date using its gridcell, then tap the visible time text. Tapping the radio input directly can time out because its label overlays the input. Assert the checked radio, the booking form heading and the final action. The read-only test ends before entering family details.
+
+```js
+await main.getByRole("gridcell", { name: /December 1, 2026 Available Spots/ }).tap();
+const day = main.getByRole("group", { name: /Availability for Tuesday/ });
+await day.getByText("8:30 am", { exact: true }).tap();
+await main.getByRole("radio", { name: "8:30 am", checked: true }).waitFor();
+await main.getByRole("button", { name: "Next", exact: true }).tap();
+await main.getByRole("heading", { name: "Client Details", exact: true }).waitFor();
+```
+
+Select the date and time from the current live grid when repeating this check.
