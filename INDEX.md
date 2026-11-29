@@ -305,3 +305,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify editable personal-agent drafts | [tip](tips/ios-agent-draft-composer.md) | iOS, universal links, composer | 2026-11-29 |
 | Verify calendars in a ZIP-specific care brief | [tip](tips/harbor-zip-brief-calendars.md) | iOS, intake, coverage | 2026-11-29 |
 | Connect personal assistants to the selected Harbor consultation | [tip](tips/harbor-mcp-consultation-review.md) | MCP, auth, consultation | 2026-11-29 |
+| Package the signed development build for an offline phone | [tip](tips/harbor-development-ipa.md) | iOS, distribution | 2026-11-29 |
