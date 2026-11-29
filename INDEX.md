@@ -308,3 +308,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Package the signed development build for an offline phone | [tip](tips/harbor-development-ipa.md) | iOS, distribution | 2026-11-29 |
 | Verify actionable branch and pilot consultation controls | [tip](tips/harbor-pilot-consultation-actions.md) | concierge, booking, QA | 2026-11-29 |
 | Verify first-time consultation continuity | [tip](tips/harbor-new-family-consultation-qa.md) | signup, consultation, QA | 2026-11-29 |
+| Verify ZIP-aware consultation navigation | [tip](tips/harbor-zip-aware-consultation-qa.md) | Chatham, app, QA | 2026-11-29 |
