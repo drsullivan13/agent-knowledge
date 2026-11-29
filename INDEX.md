@@ -313,3 +313,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Preserve an editable assistant-prepared consultation window | [tip](tips/harbor-prepared-window.md) | consultation, MCP, DST | 2026-11-29 |
 | Verify an agent-prepared consultation window | [tip](tips/harbor-consultation-window-qa.md) | MCP, consultation, datetime | 2026-11-29 |
 | Verify public and managed consultation entry separately | [tip](tips/harbor-guest-consultation-qa.md) | mobile, consultation, QA | 2026-11-29 |
+| Distinguish native agent fallback controls | [tip](tips/harbor-agent-fallback-accessibility.md) | SwiftUI, XCTest, accessibility | 2026-11-29 |
