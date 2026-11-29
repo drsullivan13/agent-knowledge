@@ -321,3 +321,4 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Verify Harbor office reply routing across web and Edge | tips/harbor-consultation-reply-routing.md | MCP, reply, routing | 2026-11-29 |
 | Replay Harbor NPPES office identity from registry input | tips/harbor-nppes-registration-replay.md | NPPES, hash, registry, contact overlay | 2026-11-29 |
+| Verify Harbor consultation availability and routing | tips/harbor-consultation-availability.md | MCP, preview, routing | 2026-11-29 |
