@@ -20,3 +20,5 @@ deno test --no-lock --allow-net=127.0.0.1 --allow-read scripts/first-week-qa/wor
 ```
 
 For a family/agent parity check in that same replay, read status first through first_week as the family, then through first_week_agent with an approved read grant. Compare pending_office_reply (owner, office, shift and review time) before commitment and shifts after commitment. Revoke the grant and verify the next agent read returns HTTP 403. The dispatch worker closes a sent reply at the earlier of its 18-hour window and the shift cutoff. The status field describes Harbor’s review deadline, not an office promise.
+
+The same workflow test now exercises a Saturday office commitment above the family’s approved cap. Check budget_choice on the family status after the first reply, submit change at the current revision, and verify the earlier signed reply returns 409. Only a fresh commitment on the updated inquiry can book the shift. The iOS terms editor must default to the current approved limit. The quote-specific review action can prefill the suggested limit.
