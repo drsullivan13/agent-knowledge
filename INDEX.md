@@ -358,3 +358,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Separate readback and outreach fixtures in first-week phone QA | tips/harbor-selected-office-resume.md | Harbor, iOS, first-week QA | 2026-11-30 |
 | Reopen a booked shift with an empty directory cache | tips/harbor-booked-office-readback.md | Harbor, SwiftUI, directory | 2026-11-30 |
 | Verify the remaining budget after visit recovery | tips/harbor-first-week-budget.md | Harbor, budget, MCP | 2026-11-30 |
+| Verify the pending interval after an office reply review comes due | tips/harbor-overdue-reply.md | Harbor, MCP, reconciliation | 2026-11-30 |
