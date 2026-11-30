@@ -373,3 +373,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | learnings/tools.md | Typecheck XCUITest sources without a simulator (swiftc -typecheck with platform XCTest) | xcuitest, swiftc, typecheck | 2026-11-30 |
 | Verify Harbor palette generator output equivalence | [tip](tips/harbor-palette-output-equivalence.md) | design tokens, OKLCH, refactoring | 2026-11-30 |
 | Signed-in Harbor directory search and assistant capture | [tip](tips/harbor-family-search-capture.md) | Harbor, app handoff, XCTest | 2026-11-30 |
+| Film the same booking in Harbor and a personal assistant | [tip](tips/harbor-film-same-booking.md) | Harbor, MCP, receipts, iOS | 2026-11-30 |
