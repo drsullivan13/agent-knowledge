@@ -375,3 +375,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Signed-in Harbor directory search and assistant capture | [tip](tips/harbor-family-search-capture.md) | Harbor, app handoff, XCTest | 2026-11-30 |
 | Film the same booking in Harbor and a personal assistant | [tip](tips/harbor-film-same-booking.md) | Harbor, MCP, receipts, iOS | 2026-11-30 |
 | Trace Harbor CI failures before retrying empty jobs | tips/harbor-ci-failure-triage.md | GitHub Actions, billing, Vercel | 2026-11-30 |
+| Verify the hidden office reply status | tips/harbor-office-reply-hidden-status.md | Harbor, Playwright, accessibility | 2026-11-30 |
