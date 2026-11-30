@@ -340,3 +340,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify rendered dark mode after a stale simulator appearance change | [resolution](resolutions/ios-simulator-appearance-stale-pixels.md) | iOS, simulator, screenshot, dark mode | 2026-11-29 |
 | Distinguish Harbor directory health from expired consumer authorization | tips/harbor-mcp-catalog-reauth.md | Harbor, MCP, OAuth, QA | 2026-11-29 |
 | Diagnose stale ChatGPT Harbor catalog via reconnect scope list | tips/harbor-assistant-account-connection-diagnosis.md | ChatGPT, OAuth, MCP, registration | 2026-11-29 |
+| Verify exact saved-week request on a dedicated simulator clipboard | tips/ios-agent-draft-composer.md | iOS, QA, clipboard | 2026-11-29 |

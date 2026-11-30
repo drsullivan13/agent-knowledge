@@ -20,3 +20,9 @@ UIApplication.shared.open(url, options: [.universalLinksOnly: true])
 ```
 
 For native QA use XCUIApplication(bundleIdentifier:) and assert the neutral sample appears as the value of a textView or textField. Keep fallback browser URLs free of message contents.
+
+For an iOS Simulator handoff, verify the actual clipboard immediately after the test taps the action. Use only a dedicated synthetic simulator and compare markers rather than logging its entire pasteboard:
+```sh
+xcrun simctl pbpaste "$test_simulator_id" | python3 -c 'import sys; text=sys.stdin.read(); assert "harbor_get_first_weeks" in text and "99999999-0000-4000-8000-000000000002" in text'
+```
+On the same isolated simulator, leaving ChatGPT and Claude uninstalled exercises a real universal-links-only failure. Inject success only for the separate test of preference persistence. A successful callback fixture is not evidence of an editable third-party composer.
