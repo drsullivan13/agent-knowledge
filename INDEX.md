@@ -345,3 +345,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Diagnose stale ChatGPT Harbor catalog via reconnect scope list | tips/harbor-assistant-account-connection-diagnosis.md | ChatGPT, OAuth, MCP, registration | 2026-11-29 |
 | Verify exact saved-week request on a dedicated simulator clipboard | tips/ios-agent-draft-composer.md | iOS, QA, clipboard | 2026-11-29 |
 | Distinguish early assistant revocation from grant expiry | tips/harbor-live-revocation-proof.md | OAuth, Harbor, QA | 2026-11-29 |
+| Replay signed office quote confirmation and distinguish queued from sent | tips/harbor-quote-confirmation-replay.md | Harbor, QA, signed-reply | 2026-11-29 |
