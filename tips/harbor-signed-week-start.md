@@ -24,3 +24,5 @@ Inspect the live public account permissions without taking action:
 ```sh
 curl -fsS https://eldercare-concierge-one.vercel.app/.well-known/oauth-authorization-server/api/mcp-auth | jq '.scopes_supported | index("harbor:first-week:start") != null'
 ```
+
+Updating an existing ChatGPT private plugin only requires Settings → Plugins → Harbor First Week → Manage app → Refresh tools. Check BOTH surfaces: Try in chat can name the tool and its input fields, and the fresh Connect another account consent page can request its new scope. A previously authorized token keeps its original permissions. For a discovery-only check leave all scopes unchecked and exit at consent.
