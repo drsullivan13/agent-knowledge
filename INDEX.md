@@ -351,3 +351,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify the saved office choice in a fresh consumer chat | tips/harbor-selected-office-resume.md | Harbor, MCP, QA | 2026-11-30 |
 | Compare saved-office evidence with public branch intake details | tips/harbor-sourced-week-offices.md | Harbor, MCP, catalog | 2026-11-30 |
 | Rehearse a public office handoff from a cold Plan launch | tips/harbor-muse-cold-plan-handoff.md | iOS, Muse, directory | 2026-11-30 |
+| Verify signed care-week starts and exact chat retries | tips/harbor-signed-week-start.md | Harbor, MCP, PostgreSQL | 2026-11-30 |
