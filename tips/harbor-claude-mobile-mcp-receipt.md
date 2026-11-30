@@ -37,3 +37,11 @@ receipt survives grant expiry and is evidence of the last check, not current
 installation. The static ChatGPT client requires its exact assigned callback
 in the deployment; an iPhone ChatGPT launch or Codex CLI run cannot establish
 that client registration.
+
+For ChatGPT workspaces using the standard issuer-qualified redirect, confirm
+`authorization_response_iss_parameter_supported` in authorization-server
+metadata and matching `iss` on success and error redirects. Set the exact URI
+with `printf %s 'https://chatgpt.com/connector_platform_oauth_redirect' | vercel env add HARBOR_MCP_CHATGPT_REDIRECT_URI production`
+and redeploy production. An accepted authorize request verifies registration;
+only an authenticated account tool call demonstrates actual account use.
+See https://developers.openai.com/plugins/build/auth.
