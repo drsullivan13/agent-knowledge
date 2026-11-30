@@ -5,9 +5,9 @@ Scan this file first to avoid duplicating existing knowledge.
 
 ---
 
-| Diagnose Harbor assistant account setup and OAuth callbacks | tips/harbor-assistant-account-connection-diagnosis.md | harbor, claude, chatgpt, oauth | 2026-11-29 |
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Diagnose Harbor assistant account setup and OAuth callbacks | tips/harbor-assistant-account-connection-diagnosis.md | harbor, claude, chatgpt, oauth | 2026-11-29 |
 | Verify family-authored consultation text across both Harbor endpoints | tips/harbor-personalized-consultation-parity.md | harbor, MCP, care_details, idempotency, iOS | 2026-11-29 |
 | Keep Harbor agent grants on the canonical owner-scoped RPC | tips/harbor-agent-grants-canonical-rpc.md | harbor, supabase, MCP, grants, revisions, security-definer | 2026-11-29 |
 | Normalize hour-only AM/PM before PostgreSQL time casts | tips/postgres-hour-only-clock-labels.md | postgres, time, am-pm, timezone, dst, scheduling | 2026-11-29 |

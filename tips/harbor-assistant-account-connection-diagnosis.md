@@ -28,3 +28,16 @@ select client_id, max(last_verified_at)
 from harbor_mcp_oauth.connection_receipts
 group by client_id;
 ```
+
+For subsequent status questions, verify the protected action after the initial
+workspace-only check. Claude's inline Connect requested harbor:bookings:read.
+ChatGPT resumed the original question after consent to workspace and booking
+reads. Include the per-tool OAuth scopes in the tool descriptor's
+`_meta.securitySchemes` and enforce the same scope independently at the server.
+A booking via a web form does not establish that an email reply link was issued.
+
+Meta distinguishes user-created custom connectors
+(https://www.meta.com/en-gb/help/superintelligence/1687253048996149/)
+from discovery in its reviewed directory. Testing personal setup requires
+authorized Muse access. Public directory availability does not verify a
+signed-in Harbor connection.
