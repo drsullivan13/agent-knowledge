@@ -32,3 +32,5 @@ Exercise the real MCP transport against migrations loaded in order, not a parall
 ```bash
 deno test --allow-net --allow-env --allow-read supabase/tests/agent_integration_test.ts
 ```
+
+For OAuth account resumption, harbor_get_first_weeks uses the verified family client with first_week(list/status), separate from case-grant mutations. When adding a scope, compare the length of scopeDescriptions with the cardinality guard in public.harbor_mcp_start. The consent test must start a transaction requesting every advertised scope through the real PostgreSQL migrations. Checking discovery alone misses a broker scope-count mismatch.
