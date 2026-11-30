@@ -338,3 +338,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Replay exhausted care-week outreach and retry one named backup | tips/harbor-backup-office-recovery.md | Harbor, MCP, idempotency | 2026-11-29 |
 | Compare contrast before rounding | [tip](tips/color-contrast-threshold-rounding.md) | WCAG, accessibility, design tokens | 2026-11-29 |
 | Verify rendered dark mode after a stale simulator appearance change | [resolution](resolutions/ios-simulator-appearance-stale-pixels.md) | iOS, simulator, screenshot, dark mode | 2026-11-29 |
+| Distinguish Harbor directory health from expired consumer authorization | tips/harbor-mcp-catalog-reauth.md | Harbor, MCP, OAuth, QA | 2026-11-29 |
