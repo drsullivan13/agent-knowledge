@@ -364,3 +364,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Check ChatGPT’s expired-connection message after Harbor consent | tips/chatgpt-harbor-expired-catalog.md | ChatGPT, Harbor, OAuth | 2026-11-30 |
 | Verify the value passed from Harbor First Week Status to another Shortcut | tips/harbor-shortcuts-status-output.md | Harbor, App Intents, Shortcuts | 2026-11-30 |
 | Replay a changed care-week tool and distinguish Claude approval from Harbor consent | tips/harbor-claude-read-replay.md | Harbor, Claude, MCP | 2026-11-30 |
+| Verify consultation context before the website MCP contacts a provider | tips/harbor-consultation-context.md | Harbor, MCP, consultations | 2026-11-30 |
