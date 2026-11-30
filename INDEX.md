@@ -368,3 +368,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | swift-frontend SwiftBridging modulemap error under Command Line Tools: use DEVELOPER_DIR | learnings/gotchas.md | swift, xcrun, Xcode | 2026-11-30 |
 | Read and rehearse a case-bound office inquiry | tips/harbor-saved-week-inquiry-receipts.md | Harbor, MCP, inquiry, QA | 2026-11-30 |
 | learnings/tools.md | Typecheck XCUITest sources without a simulator (swiftc -typecheck with platform XCTest) | xcuitest, swiftc, typecheck | 2026-11-30 |
+| Verify Harbor palette generator output equivalence | [tip](tips/harbor-palette-output-equivalence.md) | design tokens, OKLCH, refactoring | 2026-11-30 |
