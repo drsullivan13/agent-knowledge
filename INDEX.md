@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Replay an office offering a different day | tips/harbor-office-counteroffers.md | harbor, first-week, QA | 2026-11-29 |
 | Diagnose Harbor assistant account setup and OAuth callbacks | tips/harbor-assistant-account-connection-diagnosis.md | harbor, claude, chatgpt, oauth | 2026-11-29 |
 | Verify family-authored consultation text across both Harbor endpoints | tips/harbor-personalized-consultation-parity.md | harbor, MCP, care_details, idempotency, iOS | 2026-11-29 |
 | Keep Harbor agent grants on the canonical owner-scoped RPC | tips/harbor-agent-grants-canonical-rpc.md | harbor, supabase, MCP, grants, revisions, security-definer | 2026-11-29 |
