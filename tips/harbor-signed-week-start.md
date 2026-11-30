@@ -26,3 +26,17 @@ curl -fsS https://eldercare-concierge-one.vercel.app/.well-known/oauth-authoriza
 ```
 
 Updating an existing ChatGPT private plugin only requires Settings → Plugins → Harbor First Week → Manage app → Refresh tools. Check BOTH surfaces: Try in chat can name the tool and its input fields, and the fresh Connect another account consent page can request its new scope. A previously authorized token keeps its original permissions. For a discovery-only check leave all scopes unchecked and exit at consent.
+
+### Verifying whole-week withdrawal
+
+Use a disposable database with one queued inquiry for the selected office. Call harbor_withdraw_first_week with the same saved case_id, reviewed revision, request_id and confirmed=true twice. Assert that the signed read now says withdrawn and the query below returns one cancelled inquiry. Test the same call with a start-only grant first. Reject it before the workflow RPC. The withdrawal receipt establishes the case state. A separate office acknowledgment is needed to establish a booked visit’s cancellation.
+
+```sql
+select provider_id, job_type, status from public.first_week_outreach_jobs where case_id = $1;
+```
+
+Run the OAuth migration sequence to verify a previously issued 14-scope grant gains no withdrawal access when the broker begins accepting 15 scopes.
+
+```sh
+node_modules/.bin/tsx --test tests/mcp-oauth.test.ts tests/mcp-server.test.ts
+```
