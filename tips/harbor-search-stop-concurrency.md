@@ -24,3 +24,7 @@ package/native/bin/pg_ctl -D cluster -o "-k $PWD/sock -c listen_addresses='' -p 
 # Load first-week QA's migration list first, then exercise the two connections.
 package/native/bin/pg_ctl -D cluster -m fast -w stop
 ```
+
+### Consumer catalog check
+
+For a released tool, inspect Claude → Plugins → Harbor → Overview. If the saved connector tool list is stale, disconnect and reconnect that same server, select the required Harbor scopes, check the tool count and exact name, and start a fresh chat. The installed Claude connector changed from 48 to 50 tools during the stop-search rollout. Ask the same synthetic question before and after without giving the tool name. ChatGPT required reconnecting first to make its Refresh tools button available. A consumer's discovery response and its authenticated tool receipt are separate checks.
