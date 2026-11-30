@@ -17,3 +17,5 @@ From the web repository:
 ```sh
 node_modules/.bin/tsx --test tests/mcp-first-week-readback.test.ts tests/mcp-account-tools.test.ts
 ```
+
+For a saved ID missing from the catalog, signed detail includes `unresolved_preferred_provider_ids`. Only an empty raw `preferred_provider_ids` selection permits directory search, which also needs a saved service ZIP. Test both the unknown-only and mixed cases in the readback suite above.
