@@ -366,3 +366,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Replay a changed care-week tool and distinguish Claude approval from Harbor consent | tips/harbor-claude-read-replay.md | Harbor, Claude, MCP | 2026-11-30 |
 | Verify consultation context before the website MCP contacts a provider | tips/harbor-consultation-context.md | Harbor, MCP, consultations | 2026-11-30 |
 | swift-frontend SwiftBridging modulemap error under Command Line Tools: use DEVELOPER_DIR | learnings/gotchas.md | swift, xcrun, Xcode | 2026-11-30 |
+| Read and rehearse a case-bound office inquiry | tips/harbor-saved-week-inquiry-receipts.md | Harbor, MCP, inquiry, QA | 2026-11-30 |
