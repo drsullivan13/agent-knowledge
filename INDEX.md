@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Keep SwiftUI form fields discoverable with separate example prompts | tips/swiftui-form-field-accessibility-labels.md | swiftui, accessibility, dynamic-type, xctest | 2026-11-29 |
 | Verify SF Symbols without interrupting a UI test | tips/ios-simulator-symbol-audit.md | ios, swiftui, symbols, UIKit, CoreGlyphs | 2026-11-29 |
 | Replay an office offering a different day | tips/harbor-office-counteroffers.md | harbor, first-week, QA | 2026-11-29 |
 | Diagnose Harbor assistant account setup and OAuth callbacks | tips/harbor-assistant-account-connection-diagnosis.md | harbor, claude, chatgpt, oauth | 2026-11-29 |
