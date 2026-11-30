@@ -377,3 +377,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Trace Harbor CI failures before retrying empty jobs | tips/harbor-ci-failure-triage.md | GitHub Actions, billing, Vercel | 2026-11-30 |
 | Verify the hidden office reply status | tips/harbor-office-reply-hidden-status.md | Harbor, Playwright, accessibility | 2026-11-30 |
 | Use Vercel and Supabase for Harbor hosted delivery | tips/harbor-hosted-ci.md | Harbor, Vercel, Supabase, CI | 2026-11-30 |
+| Use one clock for Voice Lab retention fixtures and cold readers | learnings/gotchas.md | Vercel, retention, tests | 2026-11-30 |

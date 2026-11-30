@@ -1937,3 +1937,21 @@ Text(title).foregroundStyle(HarborStyle.navy)   // scope text color locally
   ```
   DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun swift-frontend -parse Harbor/FirstWeekViews.swift
   ```
+
+## Voice Lab retention fixtures need a shared clock
+**Date:** 2026-11-30
+**Context:** Harbor Voice Lab API tests
+**Tags:** Vercel, retention, fake clock, storage
+
+### Problem / Observation
+Fixed-date test records expired during the production build because the application used fixture time while its Blob store used wall time. Fixing only the writer made a second reader prematurely reclaim a valid lease.
+
+### Resolution / Insight
+Pass the fixture clock to every store sharing that fixture, including cold readers, and to the application. Preserve explicit clock advancement in expiry tests.
+
+### Commands / Code
+```js
+const now = options.now ?? (() => TIME);
+const store = createBlobStore({}, sdk, { now });
+const app = createApp({ env: ENV, store, now, ...options });
+```
