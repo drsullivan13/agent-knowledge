@@ -361,3 +361,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify the pending interval after an office reply review comes due | tips/harbor-overdue-reply.md | Harbor, MCP, reconciliation | 2026-11-30 |
 | Check Harbor coverage reminders with the app closed | tips/harbor-closed-app-visit-cron.md | Harbor, pg_cron, family updates | 2026-11-30 |
 | Check the family inbox and current care week in one signed read | tips/harbor-read-family-updates.md | Harbor, MCP, inbox | 2026-11-30 |
+| Check ChatGPT’s expired-connection message after Harbor consent | tips/chatgpt-harbor-expired-catalog.md | ChatGPT, Harbor, OAuth | 2026-11-30 |
