@@ -357,3 +357,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Resume a signed Harbor week using its town and exact start date | tips/harbor-selected-office-resume.md | Harbor, MCP, saved weeks | 2026-11-30 |
 | Separate readback and outreach fixtures in first-week phone QA | tips/harbor-selected-office-resume.md | Harbor, iOS, first-week QA | 2026-11-30 |
 | Reopen a booked shift with an empty directory cache | tips/harbor-booked-office-readback.md | Harbor, SwiftUI, directory | 2026-11-30 |
+| Verify the remaining budget after visit recovery | tips/harbor-first-week-budget.md | Harbor, budget, MCP | 2026-11-30 |
