@@ -59,3 +59,7 @@ Wait for the assistant's actual reply before reporting an MCP invocation.
 Never replace an unrelated pending draft or resubmit a delivered test.
 
 A November 29 live ChatGPT check distinguished a stale tool catalog from expired consent. The original plugin remained attached but had no harbor_get_first_weeks tool; its Reconnect screen offered only ten older scopes. Adding a fresh custom MCP plugin against the same production URL discovered all thirteen scopes (including first-week read and draft). In ChatGPT Plugins → Add → Add custom MCP server, choose User-Defined OAuth Client, enter harbor-chatgpt, token endpoint auth method none, and base scope harbor:workspace:read. Choose only needed permissions at consent, then explicitly mention the fresh plugin in the composer. A production draft receipt and the matching PostgreSQL row verified actual discovery and signed execution. Reconnecting an old account is not proof its installed tool catalog was refreshed.
+
+### Check a signed action without acting on a case
+
+On the Harbor website MCP, use the current signed connection to call `harbor_check_connection` with `{"account_action":"harbor_stop_first_week_search"}`. A denied result names the consent option for that action. A granted result establishes the account permission. Check local tool discovery separately if the action is missing in the consumer app. Passing an empty object keeps the existing identity-and-time receipt. The check writes the assistant verification time and does not read a care case.
