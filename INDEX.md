@@ -356,3 +356,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Check one signed Harbor action without opening a care case | tips/harbor-assistant-account-connection-diagnosis.md | Harbor, MCP, connection diagnosis | 2026-11-30 |
 | Resume a signed Harbor week using its town and exact start date | tips/harbor-selected-office-resume.md | Harbor, MCP, saved weeks | 2026-11-30 |
 | Separate readback and outreach fixtures in first-week phone QA | tips/harbor-selected-office-resume.md | Harbor, iOS, first-week QA | 2026-11-30 |
+| Reopen a booked shift with an empty directory cache | tips/harbor-booked-office-readback.md | Harbor, SwiftUI, directory | 2026-11-30 |
