@@ -9,7 +9,7 @@ A Today search fills CareStore.providers. Running it before a Plan test can hide
 
 ### Resolution / Insight
 
-Start on Plan with searchZIP false. Resolve the selected public registration by exact ID using the injected directory client. Paste the outgoing prompt back into a fixture field and compare the entire string. The ZIP and office registration belong in the Muse research prompt. The private care-week reference belongs only in a signed status request.
+Start on Plan with searchZIP false. Use HarborAccountIDs.canonical to restrict the lookup to a public NJ registration, then resolve it by exact ID using the injected directory client. A nonempty private field can still contain arbitrary text. Check that an unsupported value makes zero directory requests. Paste the outgoing prompt back into a fixture field and compare the entire string. The ZIP and office registration belong in the Muse research prompt. The private care-week reference belongs only in a signed status request.
 
 ### Commands / Code
 
