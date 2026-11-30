@@ -347,3 +347,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Distinguish early assistant revocation from grant expiry | tips/harbor-live-revocation-proof.md | OAuth, Harbor, QA | 2026-11-29 |
 | Replay signed office quote confirmation and distinguish queued from sent | tips/harbor-quote-confirmation-replay.md | Harbor, QA, signed-reply | 2026-11-29 |
 | Align care-week overview and detail follow-up times | tips/harbor-week-overview-parity.md | Harbor, QA, Postgres, MCP | 2026-11-30 |
+| Rehearse the earliest family review while an office reply is pending | tips/harbor-first-reply-review.md | Harbor, PostgreSQL, Deno, iOS | 2026-11-30 |
