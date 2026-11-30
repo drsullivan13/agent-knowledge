@@ -350,3 +350,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Rehearse the earliest family review while an office reply is pending | tips/harbor-first-reply-review.md | Harbor, PostgreSQL, Deno, iOS | 2026-11-30 |
 | Verify the saved office choice in a fresh consumer chat | tips/harbor-selected-office-resume.md | Harbor, MCP, QA | 2026-11-30 |
 | Compare saved-office evidence with public branch intake details | tips/harbor-sourced-week-offices.md | Harbor, MCP, catalog | 2026-11-30 |
+| Rehearse a public office handoff from a cold Plan launch | tips/harbor-muse-cold-plan-handoff.md | iOS, Muse, directory | 2026-11-30 |
