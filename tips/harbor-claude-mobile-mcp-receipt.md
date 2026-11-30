@@ -27,3 +27,13 @@ Code independently of Harbor consent and rerun:
 ```sh
 python3 scripts/first-week-qa/live_claude_consultation.py --brief scripts/first-week-qa/fixtures/madison-consultation.txt --synthetic-public-case
 ```
+
+For a signed-in connection check, ask the assistant to verify its Harbor account
+connection. The provider calls `harbor_check_connection({})`. Read the family’s
+records using `POST /rest/v1/rpc/harbor_mcp_connection_history` with its normal
+account session and an empty JSON object. A real check records only the canonical
+registered client and timestamp. Anonymous calls return HTTP 401. A prior
+receipt survives grant expiry and is evidence of the last check, not current
+installation. The static ChatGPT client requires its exact assigned callback
+in the deployment; an iPhone ChatGPT launch or Codex CLI run cannot establish
+that client registration.
