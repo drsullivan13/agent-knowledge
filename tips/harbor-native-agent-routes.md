@@ -18,3 +18,5 @@ UIApplication.shared.open(url, options: [.universalLinksOnly: true]) { opened in
     // Present the web option if delivery to an associated app failed.
 }
 ```
+
+On the physical iPhone, Claude's editable accessibility tree may expose a wrapper called chat-input whose value is nil after a paste. Tap the composer, send Command-V, and if the native Paste item appears, select it via app.descendants(matching: .any).matching(NSPredicate(format: "label ==[c] %@", "Paste")).firstMatch. Inspect textViews.allElementsBoundByIndex values for the exact synthetic draft before claiming success. This verified the saved-week status handoff on 2026-11-29.
