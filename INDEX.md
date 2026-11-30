@@ -354,3 +354,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify signed care-week starts, withdrawal and exact chat retries | tips/harbor-signed-week-start.md | Harbor, MCP, PostgreSQL | 2026-11-30 |
 | Verify concurrent dispatch and stop-search locks in a socket-only PostgreSQL cluster | tips/harbor-search-stop-concurrency.md | Harbor, MCP, PostgreSQL | 2026-11-30 |
 | Check one signed Harbor action without opening a care case | tips/harbor-assistant-account-connection-diagnosis.md | Harbor, MCP, connection diagnosis | 2026-11-30 |
+| Resume a signed Harbor week using its town and exact start date | tips/harbor-selected-office-resume.md | Harbor, MCP, saved weeks | 2026-11-30 |

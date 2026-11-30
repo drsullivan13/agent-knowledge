@@ -19,3 +19,7 @@ node_modules/.bin/tsx --test tests/mcp-first-week-readback.test.ts tests/mcp-acc
 ```
 
 For a saved ID missing from the catalog, signed detail includes `unresolved_preferred_provider_ids`. Only an empty raw `preferred_provider_ids` selection permits directory search, which also needs a saved service ZIP. Test both the unknown-only and mixed cases in the readback suite above.
+
+### Returning with a town and an exact week start
+
+Call the signed `harbor_get_first_weeks` tool with `{"town":"Chatham","starts_on":"2026-12-05"}` when the family identifies the first day of its saved week. With one match the existing care detail includes the selected office and shift status. With multiple matches, only matching summaries are returned and the family can distinguish them. If an older assistant instead lists weeks and asks for a second tool approval to fetch the case ID, inspect its installed schema. A current catalog lists case_id, town, starts_on and offset. Treat a shift date alone as distinct from the plan start date.
