@@ -1,0 +1,30 @@
+## Diagnose Harbor account setup from the actual assistant
+**Date:** 2026-11-29
+**Context:** Claude personal plugins, ChatGPT personal MCP server, Harbor OAuth
+**Tags:** harbor, claude, chatgpt, mcp, oauth, pkce
+
+### Problem / Observation
+
+Claude can retain a Harbor connector under **Not active** and still describe a stale set of tools. ChatGPT can install a private plugin before connecting the underlying OAuth app. A redirect back to the plugin directory may conceal an OAuth error.
+
+### Resolution / Insight
+
+In Claude's Plugins → Your plugins, choose Connect on the inactive Harbor entry. Grant the requested read scope. In a new chat, ask for harbor_check_connection and allow the read. Match the provider's real reply to a new server receipt.
+
+In ChatGPT use Plugins → Add → Add custom MCP server. Choose OAuth, advanced settings, User-Defined OAuth Client, client ID harbor-chatgpt, token endpoint authentication none, and base scope harbor:workspace:read. When diagnosing a failed redirect, inspect only the error and error_description from the observed ChatGPT callback. Never copy state, authorization codes, or grant values into logs. RFC 6749 section 3.1 requires ignoring unknown authorization parameters while retaining strict duplicate rejection and validation of security-relevant parameters.
+
+### Commands / Code
+
+Run the real PostgreSQL-backed OAuth suite in the web checkout:
+
+```sh
+npx tsx --test tests/mcp-oauth.test.ts
+```
+
+Compare a no-family-data receipt timestamp to the actual assistant test:
+
+```sql
+select client_id, max(last_verified_at)
+from harbor_mcp_oauth.connection_receipts
+group by client_id;
+```

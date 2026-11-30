@@ -5,6 +5,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 ---
 
+| Diagnose Harbor assistant account setup and OAuth callbacks | tips/harbor-assistant-account-connection-diagnosis.md | harbor, claude, chatgpt, oauth | 2026-11-29 |
 | Title | File | Tags | Date |
 |-------|------|------|------|
 | Verify family-authored consultation text across both Harbor endpoints | tips/harbor-personalized-consultation-parity.md | harbor, MCP, care_details, idempotency, iOS | 2026-11-29 |
