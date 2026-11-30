@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Film Harbor handing off to a real iPhone assistant | tips/harbor-physical-phone-film.md | harbor, iPhone, Claude, XCTest, video | 2026-11-30 |
 | Record a Harbor saved inquiry receipt for a demo | tips/harbor-inquiry-demo-footage.md | harbor, simulator, inquiry, video | 2026-11-30 |
 | Replay an office price through the signed form | tips/harbor-branded-shift-reply.md | harbor, office, browser | 2026-11-29 |
 | Keep intake routes independent of first-visit sources | tips/harbor-form-review-date.md | harbor, directory, evidence | 2026-11-29 |
