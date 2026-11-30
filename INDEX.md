@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| SwiftUI root foregroundStyle flattens Form button tint and destructive red | learnings/gotchas.md | swiftui, accessibility, forms, tint, harbor | 2026-11-29 |
 | Show an office-agreed visit in the care market’s time zone | tips/harbor-agreed-time-display.md | harbor, swift, timezone | 2026-11-29 |
 | Clean Harbor’s simulator workspace throughout QA | tips/harbor-simulator-run-cleanup.md | harbor, Xcode, cleanup, simulator, Droid | 2026-11-29 |
 | Keep SwiftUI field titles accessible with persistent labels and custom prompts | tips/swiftui-persistent-field-labels.md | swiftui, accessibility, forms, xctest | 2026-11-29 |

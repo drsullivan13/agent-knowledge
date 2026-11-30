@@ -1905,3 +1905,25 @@ codex exec --ephemeral --skip-git-repo-check -s read-only --ignore-user-config -
   -c 'mcp_servers.harbor.url="https://…/mcp"' -c 'mcp_servers.harbor.enabled_tools=["find_care","prepare_consultation"]' -
 ```
 See HarborMobile `scripts/first-week-qa/live_agent_consultation.py`.
+
+## SwiftUI root foregroundStyle flattens Form button tint and destructive red
+**Date:** 2026-11-29
+**Context:** HarborMobile SwiftUI, iOS 27 simulator screenshots
+**Tags:** swiftui, accessibility, forms, tint, foregroundStyle, buttons, harbor
+
+### Problem / Observation
+
+`HarborTabs` applies `.foregroundStyle(HarborStyle.navy)` to the whole `TabView`. In the audit screenshots, Form buttons ("Sign out" with `role: .destructive`, "Withdraw this week", "Approve and start this week", "Mark as read", "Back up this brief") render in the same navy as body text. Users cannot tell actions from static rows, and enabled buttons look the same as content.
+
+### Resolution / Insight
+
+Use `.tint` for accent color, not a root `.foregroundStyle`. Put navy text color on the specific text or label views that need it. When you review SwiftUI color, compare the screenshots against the source. A root foreground style overrides the button styling that the code appears to set.
+
+### Commands / Code
+
+```swift
+// Avoid on TabView/NavigationStack roots:
+// .foregroundStyle(HarborStyle.navy)
+TabView { ... }.tint(HarborStyle.teal)
+Text(title).foregroundStyle(HarborStyle.navy)   // scope text color locally
+```
