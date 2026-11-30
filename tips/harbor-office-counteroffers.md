@@ -18,3 +18,5 @@ From HarborMobile run:
 ```sh
 deno test --no-lock --allow-net=127.0.0.1 --allow-read scripts/first-week-qa/workflow_test.ts
 ```
+
+For a family/agent parity check in that same replay, read status first through first_week as the family, then through first_week_agent with an approved read grant. Compare pending_office_reply (owner, office, shift and review time) before commitment and shifts after commitment. Revoke the grant and verify the next agent read returns HTTP 403. The dispatch worker closes a sent reply at the earlier of its 18-hour window and the shift cutoff. The status field describes Harbor’s review deadline, not an office promise.
