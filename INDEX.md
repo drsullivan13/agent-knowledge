@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Clean Harbor’s simulator workspace throughout QA | tips/harbor-simulator-run-cleanup.md | harbor, Xcode, cleanup, simulator, Droid | 2026-11-29 |
 | Keep SwiftUI field titles accessible with persistent labels and custom prompts | tips/swiftui-persistent-field-labels.md | swiftui, accessibility, forms, xctest | 2026-11-29 |
 | Keep SwiftUI form fields discoverable with separate example prompts | tips/swiftui-form-field-accessibility-labels.md | swiftui, accessibility, dynamic-type, xctest | 2026-11-29 |
 | Verify SF Symbols without interrupting a UI test | tips/ios-simulator-symbol-audit.md | ios, swiftui, symbols, UIKit, CoreGlyphs | 2026-11-29 |
