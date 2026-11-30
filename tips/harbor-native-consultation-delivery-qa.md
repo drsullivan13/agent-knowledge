@@ -1,0 +1,20 @@
+## Verify native consultation delivery and ambiguous receipts
+**Date:** 2026-11-29
+**Context:** HarborMobile, SwiftUI, XCTest
+**Tags:** iOS, consultation, receipt, status, simulator
+
+### Problem / Observation
+
+A timeout after an office send leaves two possible outcomes. Creating a new ticket or enabling a second send can duplicate outreach. Office readiness is independent of whether an individual inquiry entered delivery.
+
+### Resolution / Insight
+
+Use public prepare_consultation with only office and ZIP for readiness. Issue the personalized ticket only after Send with Harbor. Keep its handle for consultation_status and require a confirmed sent receipt. Fail the synthetic UI fixture if a second send occurs during status recovery. Only a fresh status result of ready can support an explicit same-ticket retry.
+
+### Commands / Code
+
+From HarborMobile, boot an iPhone simulator and supply its UDID as HARBOR_SIM_ID. The fixture intercepts every network request.
+
+```sh
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -project Harbor.xcodeproj -scheme Harbor -destination "id=$HARBOR_SIM_ID" -parallel-testing-enabled NO -only-testing:HarborUITests/HarborUITests/testDirectSendShowsCarrierReceipt -only-testing:HarborUITests/HarborUITests/testDirectSendPausedLeavesAssistantAvailable -only-testing:HarborUITests/HarborUITests/testUncertainDeliveryOffersOnlyStatusLookup test
+```
