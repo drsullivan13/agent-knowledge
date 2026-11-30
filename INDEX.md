@@ -352,3 +352,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Compare saved-office evidence with public branch intake details | tips/harbor-sourced-week-offices.md | Harbor, MCP, catalog | 2026-11-30 |
 | Rehearse a public office handoff from a cold Plan launch | tips/harbor-muse-cold-plan-handoff.md | iOS, Muse, directory | 2026-11-30 |
 | Verify signed care-week starts, withdrawal and exact chat retries | tips/harbor-signed-week-start.md | Harbor, MCP, PostgreSQL | 2026-11-30 |
+| Verify concurrent dispatch and stop-search locks in a socket-only PostgreSQL cluster | tips/harbor-search-stop-concurrency.md | Harbor, MCP, PostgreSQL | 2026-11-30 |
