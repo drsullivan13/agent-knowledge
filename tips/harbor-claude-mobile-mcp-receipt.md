@@ -18,3 +18,12 @@ From the iOS checkout, replay the exported synthetic native brief against Codex.
 ```sh
 python3 scripts/first-week-qa/live_agent_consultation.py --brief /tmp/harbor-model-qa/phone-brief.txt --provider-id north-jersey-hp-hp0104400 --zip 07928 --synthetic-public-case
 ```
+
+The matching Claude Code check runs with isolated tools and the same public
+brief. A connected MCP server at initialization followed by an Anthropic 401
+means model authentication failed before invocation. Reauthenticate Claude
+Code independently of Harbor consent and rerun:
+
+```sh
+python3 scripts/first-week-qa/live_claude_consultation.py --brief scripts/first-week-qa/fixtures/madison-consultation.txt --synthetic-public-case
+```
