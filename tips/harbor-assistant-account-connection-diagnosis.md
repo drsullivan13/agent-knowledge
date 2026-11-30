@@ -57,3 +57,5 @@ muse.buttons["hch-send-button"]
 Verify the editor clears and the outgoing message appears in the thread.
 Wait for the assistant's actual reply before reporting an MCP invocation.
 Never replace an unrelated pending draft or resubmit a delivered test.
+
+A November 29 live ChatGPT check distinguished a stale tool catalog from expired consent. The original plugin remained attached but had no harbor_get_first_weeks tool; its Reconnect screen offered only ten older scopes. Adding a fresh custom MCP plugin against the same production URL discovered all thirteen scopes (including first-week read and draft). In ChatGPT Plugins → Add → Add custom MCP server, choose User-Defined OAuth Client, enter harbor-chatgpt, token endpoint auth method none, and base scope harbor:workspace:read. Choose only needed permissions at consent, then explicitly mention the fresh plugin in the composer. A production draft receipt and the matching PostgreSQL row verified actual discovery and signed execution. Reconnecting an old account is not proof its installed tool catalog was refreshed.

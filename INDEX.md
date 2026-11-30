@@ -339,3 +339,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Compare contrast before rounding | [tip](tips/color-contrast-threshold-rounding.md) | WCAG, accessibility, design tokens | 2026-11-29 |
 | Verify rendered dark mode after a stale simulator appearance change | [resolution](resolutions/ios-simulator-appearance-stale-pixels.md) | iOS, simulator, screenshot, dark mode | 2026-11-29 |
 | Distinguish Harbor directory health from expired consumer authorization | tips/harbor-mcp-catalog-reauth.md | Harbor, MCP, OAuth, QA | 2026-11-29 |
+| Diagnose stale ChatGPT Harbor catalog via reconnect scope list | tips/harbor-assistant-account-connection-diagnosis.md | ChatGPT, OAuth, MCP, registration | 2026-11-29 |
