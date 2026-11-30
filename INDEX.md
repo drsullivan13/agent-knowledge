@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Verify family-authored consultation text across both Harbor endpoints | tips/harbor-personalized-consultation-parity.md | harbor, MCP, care_details, idempotency, iOS | 2026-11-29 |
 | Keep Harbor agent grants on the canonical owner-scoped RPC | tips/harbor-agent-grants-canonical-rpc.md | harbor, supabase, MCP, grants, revisions, security-definer | 2026-11-29 |
 | Normalize hour-only AM/PM before PostgreSQL time casts | tips/postgres-hour-only-clock-labels.md | postgres, time, am-pm, timezone, dst, scheduling | 2026-11-29 |
 | Verify reviewed Harbor web office description publication | tips/harbor-reviewed-web-description-publication.md | harbor, descriptions, publication, provenance, cards, tests | 2026-11-25 |
