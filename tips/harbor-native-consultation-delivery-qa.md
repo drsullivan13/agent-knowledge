@@ -24,3 +24,9 @@ The website MCP now checks delivery configuration when preparing an inquiry for 
 ```sh
 node_modules/.bin/tsx --test tests/mcp-public-consultation.test.ts tests/mcp-server.test.ts
 ```
+
+The readiness request works before login. Test the guest state in the selected office’s editor using the paused and ready fixtures; only the ready state should offer sign-in to send. Run from the iOS checkout:
+
+```sh
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -project Harbor.xcodeproj -scheme Harbor -destination "id=$HARBOR_SIM_ID" -parallel-testing-enabled NO -only-testing:HarborUITests/HarborUITests/testGuestCanContactMadisonWhenEmailIsPaused -only-testing:HarborUITests/HarborUITests/testGuestCanSignInWhenOfficeEmailIsReady test
+```
