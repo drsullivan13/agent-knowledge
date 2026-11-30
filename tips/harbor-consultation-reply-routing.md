@@ -50,3 +50,11 @@ Read harbor_consultation_summary, then pass exactly one bookingId (managed) or p
 ```sh
 node_modules/.bin/tsx --test tests/consultation-invite.test.ts tests/mcp-account-tools.test.ts
 ```
+
+### Family reports of an office callback
+
+A personal scheduler can use callback_follow_up.preferred_window_ends_at as a check-in point. A direct call to the family is known to Harbor only if the family reports it. Record the report through harbor_record_callback_report using the callback_revision from the same booking in the latest owner-authorized summary. A correction increments the revision, so a delayed earlier write cannot restore a cleared report. The phone booking ledger retains the office evidence and the family report in separate columns; a reported call never establishes an appointment.
+
+```sh
+node_modules/.bin/tsx --test tests/consultation-callback-report.test.ts tests/consultation-office-callback.test.ts tests/mcp-server.test.ts
+```
