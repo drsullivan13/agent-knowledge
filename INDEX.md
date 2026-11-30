@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Record a Harbor saved inquiry receipt for a demo | tips/harbor-inquiry-demo-footage.md | harbor, simulator, inquiry, video | 2026-11-30 |
 | Replay an office price through the signed form | tips/harbor-branded-shift-reply.md | harbor, office, browser | 2026-11-29 |
 | Keep intake routes independent of first-visit sources | tips/harbor-form-review-date.md | harbor, directory, evidence | 2026-11-29 |
 | Verify native assistant access after a lost reply | tips/harbor-native-grant-snapshot.md | harbor, ios, oauth, replay | 2026-11-29 |
