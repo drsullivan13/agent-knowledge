@@ -41,3 +41,19 @@ Meta distinguishes user-created custom connectors
 from discovery in its reviewed directory. Testing personal setup requires
 authorized Muse access. Public directory availability does not verify a
 signed-in Harbor connection.
+
+For expressly authorized native iPhone QA, Muse's bundle identifier is
+`com.facebook.hatch`. The composer is the text view `lobster-chat-input` and
+the send button is `hch-send-button`. A generic accessible Send tap returned
+success while the complete test prompt was still in the composer. If the
+editor still equals the exact pending QA draft, the following app-specific
+interaction worked:
+
+```swift
+muse.buttons["hch-send-button"]
+    .coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+```
+
+Verify the editor clears and the outgoing message appears in the thread.
+Wait for the assistant's actual reply before reporting an MCP invocation.
+Never replace an unrelated pending draft or resubmit a delivered test.
