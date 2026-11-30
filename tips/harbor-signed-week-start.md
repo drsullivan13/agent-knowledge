@@ -22,5 +22,5 @@ node_modules/.bin/tsx --test tests/mcp-oauth.test.ts tests/mcp-server.test.ts te
 Inspect the live public account permissions without taking action:
 
 ```sh
-curl -fsS https://eldercare-concierge-one.vercel.app/.well-known/oauth-authorization-server | jq '.scopes_supported | index("harbor:first-week:start") != null'
+curl -fsS https://eldercare-concierge-one.vercel.app/.well-known/oauth-authorization-server/api/mcp-auth | jq '.scopes_supported | index("harbor:first-week:start") != null'
 ```
