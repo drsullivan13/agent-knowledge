@@ -18,3 +18,9 @@ Run from the iOS repository with agent-browser on PATH to include the office for
 ```sh
 deno test --no-lock --allow-net=127.0.0.1 --allow-read --allow-run=agent-browser scripts/first-week-qa
 ```
+
+On iOS, even a nonempty local provider cache can contain only a brand name. Resolve a pending office by its exact public ID, prefer the resolved branch while that ID still matches, and retain the cached name during a lookup failure. To exercise the cold Plan path, run:
+
+```sh
+DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -scheme Harbor -destination 'platform=iOS Simulator,name=iPhone 17' -parallel-testing-enabled NO -only-testing:HarborUITests/HarborUITests/testSavedWeekShowsOneOfficeReviewUnlessAnotherUpdateIsEarlier test
+```
