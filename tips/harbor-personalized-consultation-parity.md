@@ -38,3 +38,5 @@ The standard preview must omit care_details even when the user names an office a
 qa=scripts/first-week-qa
 python3 "$qa/live_agent_consultation.py" --brief "$qa/fixtures/madison-saturday-preview.txt" --expected-care-note 'Dad comes home Friday. Can someone be with him Saturday morning?' --provider-id north-jersey-hp-hp0104400 --zip 07928 --synthetic-public-case
 ```
+
+For read-only public tools on the mixed OAuth website MCP, advertise the anonymous scheme with `_meta: { securitySchemes: [{ type: "noauth" }] }`. Verify the actual production descriptor as well as an anonymous tool call. A client with an old private plugin installation can retain its previous auth policy. Replay with the same family prompt in a fresh consumer chat and distinguish tool arguments, returned text, and any personal-email composer the host renders.
