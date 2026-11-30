@@ -1102,3 +1102,17 @@ droid plugin uninstall pstack@plugins --scope user # removal
 # verify: slash invocation from headless
 droid exec "/poteto-help which skill restates a message plainly?"
 ```
+
+## Typecheck HarborMobile SwiftUI files without a simulator or Xcode build
+**Date:** 2026-11-29
+**Context:** HarborMobile, xcode-select points at Command Line Tools so `xcrun --sdk iphonesimulator` fails
+**Tags:** swift, swiftui, xcrun, typecheck, ios-sdk, harbor
+
+`swiftc -parse` only checks syntax. For a real type check of all app sources with no simulator, point at Xcode.app for one command:
+
+```sh
+export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
+SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
+xcrun swiftc -typecheck -sdk "$SDK" -target arm64-apple-ios18.0-simulator Harbor/*.swift
+```
+Takes about 2 minutes on an 8 GB Mac; exit 0 means the whole Harbor target type-checks.
