@@ -31,3 +31,10 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts/first-week-qa 
 
 For a staging or production read-only comparison use tools/call with
 `{"name":"prepare_consultation","arguments":{"provider_id":"north-jersey-hp-hp0104400","zip":"07928","care_details":"Weekday meals starting Friday."}}`.
+
+The standard preview must omit care_details even when the user names an office and asks about email sharing. Compare that path with the Saturday synthetic fixture, which asks to keep travel plans private. To verify a live CLI agent sends exactly the family-authored note, run from harbor-ios:
+
+```sh
+qa=scripts/first-week-qa
+python3 "$qa/live_agent_consultation.py" --brief "$qa/fixtures/madison-saturday-preview.txt" --expected-care-note 'Dad comes home Friday. Can someone be with him Saturday morning?' --provider-id north-jersey-hp-hp0104400 --zip 07928 --synthetic-public-case
+```
