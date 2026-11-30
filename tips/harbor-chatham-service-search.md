@@ -15,3 +15,5 @@ curl -fsS 'https://eldercare-concierge-one.vercel.app/api/search?zip=07928&categ
 curl -fsS 'https://eldercare-concierge-one.vercel.app/api/research?id=north-jersey-hp-hp0397500' | jq '.firstVisit'
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer sh DirectoryTests/run.sh --live
 ```
+
+For public MCP release QA, call find_care on the production /api/mcp with zip 07928. Check each exact office's published_services.services, source_url and checked_at alongside its own first_visit source. Use the registration-keyed nj-home-care-first-visit.json for reviewed branch services. The Morris County Home Instead branch page verifies both the local intake number and transitional care. An office service list supplies no evidence of a particular shift being staffed.
