@@ -1116,3 +1116,17 @@ SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
 xcrun swiftc -typecheck -sdk "$SDK" -target arm64-apple-ios18.0-simulator Harbor/*.swift
 ```
 Takes about 2 minutes on an 8 GB Mac; exit 0 means the whole Harbor target type-checks.
+
+## Typecheck Harbor Swift while other agents edit the tree
+**Date:** 2026-11-29
+**Context:** HarborMobile, parallel agent sessions editing Harbor/*.swift
+**Tags:** swift, swiftc, typecheck, harbor, concurrency
+
+`swiftc -typecheck Harbor/*.swift` fails with `error: input file '...' was modified during the build` when another session saves a file mid-run. Typecheck a snapshot instead:
+
+```sh
+D=$(mktemp -d); cp Harbor/*.swift "$D"/
+SWIFTC=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc
+SDK=$(DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun --sdk iphonesimulator --show-sdk-path)
+"$SWIFTC" -typecheck -sdk "$SDK" -target arm64-apple-ios18.0-simulator "$D"/*.swift; echo $?; rm -rf "$D"
+```

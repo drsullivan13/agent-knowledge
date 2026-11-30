@@ -333,3 +333,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify Harbor consultation availability and routing | tips/harbor-consultation-availability.md | MCP, preview, routing | 2026-11-29 |
 | Verify native consultation delivery and ambiguous receipts | tips/harbor-native-consultation-delivery-qa.md | iOS, consultation, receipt, simulator | 2026-11-29 |
 | Typecheck HarborMobile SwiftUI files without a simulator | learnings/tools.md | swift, swiftui, xcrun, typecheck, harbor | 2026-11-29 |
+| Typecheck Harbor Swift from a snapshot when other agents edit files | learnings/tools.md | swift, swiftc, typecheck, harbor, concurrency | 2026-11-29 |
