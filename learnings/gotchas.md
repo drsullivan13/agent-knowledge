@@ -1927,3 +1927,13 @@ Use `.tint` for accent color, not a root `.foregroundStyle`. Put navy text color
 TabView { ... }.tint(HarborStyle.teal)
 Text(title).foregroundStyle(HarborStyle.navy)   // scope text color locally
 ```
+
+## swift-frontend fails with "redefinition of module 'SwiftBridging'" under Command Line Tools
+
+- **Tags:** swift, xcrun, swift-frontend, modulemap, CommandLineTools, xcode-select
+- **Context:** `xcrun swift-frontend -parse File.swift` on macOS when `xcode-select -p` points at `/Library/Developer/CommandLineTools`.
+- **Symptom:** every file fails with `module.modulemap: error: redefinition of module 'SwiftBridging'` (also defined in `bridging.modulemap`), even for parse-only runs.
+- **Fix:** point that one command at the full Xcode toolchain without changing global settings:
+  ```
+  DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun swift-frontend -parse Harbor/FirstWeekViews.swift
+  ```
