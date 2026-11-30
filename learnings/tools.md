@@ -1130,3 +1130,18 @@ SWIFTC=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctool
 SDK=$(DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun --sdk iphonesimulator --show-sdk-path)
 "$SWIFTC" -typecheck -sdk "$SDK" -target arm64-apple-ios18.0-simulator "$D"/*.swift; echo $?; rm -rf "$D"
 ```
+
+## Typecheck XCUITest sources without building or booting a simulator
+**Date:** 2026-11-30
+**Context:** Harbor iOS UI tests (HarborUITests), Xcode 27
+**Tags:** xcuitest, swiftc, typecheck, xctest, ios, no-simulator
+
+`swiftc -parse` only checks syntax. To typecheck UI test files against XCTest without xcodebuild or a booted simulator, point swiftc at the simulator platform's XCTest framework:
+```sh
+export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
+SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
+PLAT=$(xcrun --sdk iphonesimulator --show-sdk-platform-path)
+xcrun --sdk iphonesimulator swiftc -typecheck -target arm64-apple-ios18.0-simulator -sdk "$SDK" \
+  -F "$PLAT/Developer/Library/Frameworks" -I "$PLAT/Developer/usr/lib" HarborUITests/*.swift
+```
+Works for UI-test targets that don't import the app module. Harbor.xcodeproj uses file-system synchronized groups, so adding or deleting files in HarborUITests needs no pbxproj edit.
