@@ -18,3 +18,9 @@ From HarborMobile, boot an iPhone simulator and supply its UDID as HARBOR_SIM_ID
 ```sh
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -project Harbor.xcodeproj -scheme Harbor -destination "id=$HARBOR_SIM_ID" -parallel-testing-enabled NO -only-testing:HarborUITests/HarborUITests/testDirectSendShowsCarrierReceipt -only-testing:HarborUITests/HarborUITests/testDirectSendPausedLeavesAssistantAvailable -only-testing:HarborUITests/HarborUITests/testUncertainDeliveryOffersOnlyStatusLookup test
 ```
+
+The website MCP now checks delivery configuration when preparing an inquiry for a ZIP-covered office. Its anonymous call forwards only provider_id and zip to the delivery service. An upstream preview must match both fields and published coverage before its status is trusted. A timeout or mismatched office leaves delivery unknown and the local draft available. A disabled email route has no send tool. Run the regression from the website checkout:
+
+```sh
+node_modules/.bin/tsx --test tests/mcp-public-consultation.test.ts tests/mcp-server.test.ts
+```
