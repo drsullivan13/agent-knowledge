@@ -378,3 +378,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify the hidden office reply status | tips/harbor-office-reply-hidden-status.md | Harbor, Playwright, accessibility | 2026-11-30 |
 | Use Vercel and Supabase for Harbor hosted delivery | tips/harbor-hosted-ci.md | Harbor, Vercel, Supabase, CI | 2026-11-30 |
 | Use one clock for Voice Lab retention fixtures and cold readers | learnings/gotchas.md | Vercel, retention, tests | 2026-11-30 |
+
+| Harbor office email by exact ZIP | [tip](tips/harbor-office-actions-by-zip.md) | Harbor, SwiftUI, email readiness | 2026-12-01 |
