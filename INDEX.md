@@ -380,3 +380,4 @@ Scan this file first to avoid duplicating existing knowledge.
 | Use one clock for Voice Lab retention fixtures and cold readers | learnings/gotchas.md | Vercel, retention, tests | 2026-11-30 |
 
 | Harbor office email by exact ZIP | [tip](tips/harbor-office-actions-by-zip.md) | Harbor, SwiftUI, email readiness | 2026-12-01 |
+| Verify the Harbor multi-plan draft library | [tip](tips/harbor-draft-library-verification.md) | Harbor, drafts, identity, sign-in | 2026-12-01 |
