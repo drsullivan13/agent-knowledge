@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Verify mobile office experience scores against public research | tips/harbor-mobile-public-score-readback.md | mobile, provider directory, public scores | 2026-12-01 |
 | Replay researched provider choice through the mobile desk | tips/harbor-shortlist-mobile-replay.md | shortlist, WebKit, office research | 2026-12-01 |
 | Rehearse the phone handoff from a family quote receipt | tips/harbor-quote-call-runtime.md | harbor, phone, quote, SIP | 2026-12-01 |
 | Compare requested and agreed Saturday care on the same iPhone | tips/harbor-saturday-coverage-review.md | harbor, swiftui, first-week, receipts, xcuitest | 2026-11-30 |
