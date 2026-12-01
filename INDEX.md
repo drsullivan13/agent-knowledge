@@ -7,6 +7,7 @@ Scan this file first to avoid duplicating existing knowledge.
 
 | Title | File | Tags | Date |
 |-------|------|------|------|
+| Replay researched provider choice through the mobile desk | tips/harbor-shortlist-mobile-replay.md | shortlist, WebKit, office research | 2026-12-01 |
 | Rehearse the phone handoff from a family quote receipt | tips/harbor-quote-call-runtime.md | harbor, phone, quote, SIP | 2026-12-01 |
 | Compare requested and agreed Saturday care on the same iPhone | tips/harbor-saturday-coverage-review.md | harbor, swiftui, first-week, receipts, xcuitest | 2026-11-30 |
 | Film Harbor handing off to a real iPhone assistant | tips/harbor-physical-phone-film.md | harbor, iPhone, Claude, XCTest, video | 2026-11-30 |
