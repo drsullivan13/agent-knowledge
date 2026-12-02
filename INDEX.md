@@ -386,3 +386,5 @@ Scan this file first to avoid duplicating existing knowledge.
 | Verify the Harbor multi-plan draft library | [tip](tips/harbor-draft-library-verification.md) | Harbor, drafts, identity, sign-in | 2026-12-01 |
 
 | Verify actual browser zoom and keyboard focus in Harbor | tips/harbor-browser-zoom-and-keyboard-qa.md | harbor, playwright, webkit, keyboard, browser zoom, reflow | 2026-12-01 |
+
+| Replay a private Harbor receipt in WebKit with fixture-only auth and data | tips/harbor-synthetic-browser-receipt.md | harbor, playwright, webkit, supabase, synthetic, inbox, receipt | 2026-12-01 |
